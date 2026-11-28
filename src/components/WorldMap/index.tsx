@@ -5,11 +5,14 @@ import { feature } from 'topojson-client';
 import world from 'world-atlas/countries-110m.json';
 
 import { catalogueData } from '@site/src/data/catalogueData';
+import { countryNames } from './countryNames';
 import styles from './styles.module.css';
 
 const WIDTH = 1000;
 const HEIGHT = 520;
 const MAX_ZOOM = 8;
+const MAX_MANUAL_ZOOM = 14;
+const DRAG_THRESHOLD = 5; // px moved before a press becomes a drag
 const LABEL_GAP = 34; // min. on-screen distance (px) between two labelled pins
 const ANTARCTICA = '010';
 
@@ -36,17 +39,23 @@ const allDestinations = catalogueData.flatMap((continent) =>
 
 /** Visible part of the SVG, in SVG units */
 type Area = { x0: number; x1: number; y0: number; y1: number };
+type Box = [[number, number], [number, number]];
+type View = { k: number; x: number; y: number };
 
-/** Zoom transform that frames the given points inside `area`, keeping `margin` SVG units clear. */
-function frame(points: Pin[], area: Area, margin: number) {
-  if (points.length === 0) return { k: 1, x: 0, y: 0 };
+/** What the map is zoomed on: a region chip, or a country that was clicked */
+type Focus = { kind: 'region'; slug: string } | { kind: 'country'; id: string };
+
+function pointsBox(points: { x: number; y: number }[], pad: number): Box {
   const xs = points.map((p) => p.x);
   const ys = points.map((p) => p.y);
-  const pad = 10;
-  const x0 = Math.min(...xs) - pad;
-  const x1 = Math.max(...xs) + pad;
-  const y0 = Math.min(...ys) - pad;
-  const y1 = Math.max(...ys) + pad;
+  return [
+    [Math.min(...xs) - pad, Math.min(...ys) - pad],
+    [Math.max(...xs) + pad, Math.max(...ys) + pad],
+  ];
+}
+
+/** Zoom transform that frames `box` inside `area`, keeping `margin` SVG units clear. */
+function frame([[x0, y0], [x1, y1]]: Box, area: Area, margin: number): View {
   const w = area.x1 - area.x0 - 2 * margin;
   const h = area.y1 - area.y0 - 2 * margin;
   const k = Math.min(MAX_ZOOM, w / (x1 - x0), h / (y1 - y0));
@@ -66,6 +75,14 @@ export default function WorldMap() {
       { type: 'FeatureCollection', features: land } as any,
     );
     const path = geoPath(projection);
+    // Zoom box of a country: its largest polygon, so that e.g. France isn't framed
+    // together with French Guiana, nor the USA with Alaska
+    const zoomBox = (f: any): Box => {
+      if (f.geometry.type !== 'MultiPolygon') return path.bounds(f) as Box;
+      const parts = f.geometry.coordinates.map((coordinates: any) => ({ type: 'Polygon', coordinates }));
+      const largest = parts.reduce((a: any, b: any) => (path.area(b) > path.area(a) ? b : a));
+      return path.bounds(largest) as Box;
+    };
     const pins: Pin[] = allDestinations
       .filter((d) => d.coordinates)
       .map((d) => {
@@ -73,7 +90,13 @@ export default function WorldMap() {
         return { ...d, x, y };
       });
     return {
-      countries: land.map((f: any) => ({ id: f.id as string, name: f.properties.name, d: path(f)! })),
+      countries: land.map((f: any) => ({
+        // A few disputed territories have no ISO code
+        id: (f.id ?? f.properties.name) as string,
+        name: countryNames[f.id ?? f.properties.name] ?? (f.properties.name as string),
+        d: path(f)!,
+        box: zoomBox(f),
+      })),
       graticule: path(geoGraticule10())!,
       sphere: path({ type: 'Sphere' })!,
       pins,
@@ -86,7 +109,8 @@ export default function WorldMap() {
     [],
   );
 
-  const [region, setRegion] = useState<string>('mundo');
+  const [focus, setFocus] = useState<Focus>({ kind: 'region', slug: 'mundo' });
+  const [manual, setManual] = useState<View | null>(null); // after +/− or dragging
   const [activeSlug, setActiveSlug] = useState<string>(pins[0]?.slug);
   const active = pins.find((p) => p.slug === activeSlug);
 
@@ -113,12 +137,95 @@ export default function WorldMap() {
     return { x0: x0 + (compact ? 0 : visibleW * 0.34), x1: x0 + visibleW, y0, y1: y0 + visibleH };
   }, [size, scale, compact]);
 
-  const view = useMemo(() => {
-    const margin = 40 / scale; // 40 screen px
-    if (region !== 'mundo') return frame(pins.filter((p) => p.continent === region), area, margin);
-    // The whole world is too small on a phone: frame every destination instead
-    return compact ? frame(pins, area, margin) : { k: 1, x: 0, y: 0 };
-  }, [region, pins, area, compact, scale]);
+  const margin = 40 / scale; // 40 screen px
+
+  // Zoomed all the way out. The whole world is too small on a phone: frame every destination instead
+  const homeView = useMemo<View>(
+    () => (compact ? frame(pointsBox(pins, 10), area, margin) : { k: 1, x: 0, y: 0 }),
+    [compact, pins, area, margin],
+  );
+
+  const focusView = useMemo<View>(() => {
+    if (focus.kind === 'country') {
+      const country = countries.find((c) => c.id === focus.id);
+      if (country) return frame(country.box, area, margin);
+    }
+    if (focus.kind === 'region' && focus.slug !== 'mundo') {
+      return frame(pointsBox(pins.filter((p) => p.continent === focus.slug), 10), area, margin);
+    }
+    return homeView;
+  }, [focus, countries, pins, area, margin, homeView]);
+
+  const view = manual ?? focusView;
+  const zoomedIn = manual !== null || !(focus.kind === 'region' && focus.slug === 'mundo');
+
+  /** Keeps the map covering the frame while panning */
+  function clamp(v: View): View {
+    const k = Math.min(MAX_MANUAL_ZOOM, Math.max(homeView.k, v.k));
+    const vx0 = (WIDTH - size.w / scale) / 2;
+    const vy0 = (HEIGHT - size.h / scale) / 2;
+    const fit = (pos: number, span: number, v0: number, vSpan: number) =>
+      span <= vSpan ? v0 + (vSpan - span) / 2 : Math.min(v0, Math.max(v0 + vSpan - span, pos));
+    return {
+      k,
+      x: fit(v.x, WIDTH * k, vx0, size.w / scale),
+      y: fit(v.y, HEIGHT * k, vy0, size.h / scale),
+    };
+  }
+
+  /** Zoom by `factor` keeping the centre of the visible map in place */
+  function zoomBy(factor: number) {
+    const cx = (area.x0 + area.x1) / 2;
+    const cy = (area.y0 + area.y1) / 2;
+    const k = Math.min(MAX_MANUAL_ZOOM, Math.max(homeView.k, view.k * factor));
+    setManual(clamp({ k, x: cx - ((cx - view.x) * k) / view.k, y: cy - ((cy - view.y) * k) / view.k }));
+  }
+
+  function focusOn(next: Focus) {
+    setManual(null);
+    setFocus(next);
+  }
+
+  function zoomToCountry(id: string) {
+    focusOn({ kind: 'country', id });
+    const pin = pins.find((p) => p.isoCode === id);
+    if (pin) setActiveSlug(pin.slug);
+  }
+
+  const resetZoom = () => focusOn({ kind: 'region', slug: 'mundo' });
+
+  // Drag to pan. A press only becomes a drag past DRAG_THRESHOLD, so plain clicks still work.
+  const drag = useRef<{ x: number; y: number; view: View; moved: boolean } | null>(null);
+  const [dragging, setDragging] = useState(false);
+
+  function onPointerDown(e: React.PointerEvent<SVGSVGElement>) {
+    if (e.button !== 0) return;
+    drag.current = { x: e.clientX, y: e.clientY, view, moved: false };
+  }
+
+  function onPointerMove(e: React.PointerEvent<SVGSVGElement>) {
+    const d = drag.current;
+    if (!d || !zoomedIn) return;
+    const dx = e.clientX - d.x;
+    const dy = e.clientY - d.y;
+    if (!d.moved && Math.hypot(dx, dy) < DRAG_THRESHOLD) return;
+    if (!d.moved) {
+      d.moved = true;
+      setDragging(true);
+      e.currentTarget.setPointerCapture(e.pointerId);
+    }
+    setManual(clamp({ k: d.view.k, x: d.view.x + dx / scale, y: d.view.y + dy / scale }));
+  }
+
+  function onPointerUp() {
+    setDragging(false);
+    // Clear after the click event that follows pointerup, so a drag doesn't also click
+    setTimeout(() => (drag.current = null));
+  }
+
+  const wasDrag = () => drag.current?.moved === true;
+
+  const focusedCountry = focus.kind === 'country' ? countries.find((c) => c.id === focus.id) : undefined;
 
   // Pins and labels keep a constant on-screen size whatever the zoom or screen width
   const pinScale = 1 / (view.k * scale);
@@ -136,11 +243,6 @@ export default function WorldMap() {
   const countryCount = visitedIsos.size;
   const continentCount = new Set(pins.map((p) => p.continent)).size;
 
-  function selectCountry(iso: string) {
-    const pin = pins.find((p) => p.isoCode === iso);
-    if (pin) setActiveSlug(pin.slug);
-  }
-
   return (
     <section className={styles.mapHero}>
       <div className={styles.inner}>
@@ -150,7 +252,8 @@ export default function WorldMap() {
             Descubra o <em>Mundo</em>
           </h1>
           <p className={styles.subtitle}>
-            Histórias, curiosidades e dicas de cada lugar por onde passamos. Toque num ponto do mapa para começar.
+            Histórias, curiosidades e dicas de cada lugar por onde passamos. Toque num país para dar zoom e
+            num ponto para conhecer o destino.
           </p>
           <ul className={styles.stats}>
             <li><strong>{pins.length}</strong> destinos</li>
@@ -164,9 +267,11 @@ export default function WorldMap() {
                 key={r.slug}
                 type="button"
                 role="tab"
-                aria-selected={region === r.slug}
-                className={region === r.slug ? styles.chipActive : styles.chip}
-                onClick={() => setRegion(r.slug)}>
+                aria-selected={focus.kind === 'region' && focus.slug === r.slug && !manual}
+                className={
+                  focus.kind === 'region' && focus.slug === r.slug && !manual ? styles.chipActive : styles.chip
+                }
+                onClick={() => focusOn({ kind: 'region', slug: r.slug })}>
                 <span aria-hidden>{r.icon}</span> {r.name}
               </button>
             ))}
@@ -178,9 +283,20 @@ export default function WorldMap() {
             ref={svgRef}
             viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
             preserveAspectRatio="xMidYMid slice"
-            className={styles.svg}
+            className={[styles.svg, zoomedIn && styles.svgZoomed, dragging && styles.svgDragging]
+              .filter(Boolean)
+              .join(' ')}
             role="img"
-            aria-label="Mapa-múndi com os destinos do guia">
+            aria-label="Mapa-múndi com os destinos do guia"
+            onPointerDown={onPointerDown}
+            onPointerMove={onPointerMove}
+            onPointerUp={onPointerUp}
+            onPointerCancel={onPointerUp}
+            onKeyDown={(e) => e.key === 'Escape' && resetZoom()}
+            onClick={() => {
+              // Clicking the sea zooms back out
+              if (!wasDrag() && zoomedIn) resetZoom();
+            }}>
             <defs>
               <radialGradient id="cqb-ocean" cx="50%" cy="45%" r="75%">
                 <stop offset="0%" stopColor="var(--map-ocean-center)" />
@@ -201,12 +317,24 @@ export default function WorldMap() {
               {countries.map((c) => {
                 const visited = visitedIsos.has(c.id);
                 const isActive = active?.isoCode === c.id;
+                const isFocused = focusedCountry?.id === c.id;
                 return (
                   <path
-                    key={c.id ?? c.name}
+                    key={c.id}
                     d={c.d}
-                    className={isActive ? styles.countryActive : visited ? styles.countryVisited : styles.country}
-                    onClick={visited ? () => selectCountry(c.id) : undefined}>
+                    className={[
+                      isActive ? styles.countryActive : visited ? styles.countryVisited : styles.country,
+                      isFocused && !visited && styles.countryFocused,
+                    ]
+                      .filter(Boolean)
+                      .join(' ')}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      if (wasDrag()) return;
+                      // A second click on the zoomed country zooms back out
+                      if (isFocused && !manual) resetZoom();
+                      else zoomToCountry(c.id);
+                    }}>
                     <title>{c.name}</title>
                   </path>
                 );
@@ -222,7 +350,12 @@ export default function WorldMap() {
                     tabIndex={0}
                     role="button"
                     aria-label={`${p.name}, ${p.country}`}
-                    onClick={() => setActiveSlug(p.slug)}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      if (wasDrag()) return;
+                      setActiveSlug(p.slug);
+                      if (p.isoCode) zoomToCountry(p.isoCode);
+                    }}
                     onMouseEnter={() => setActiveSlug(p.slug)}
                     onFocus={() => setActiveSlug(p.slug)}
                     onKeyDown={(e) => {
@@ -244,6 +377,24 @@ export default function WorldMap() {
               })}
             </g>
           </svg>
+
+          <div className={styles.controls}>
+            <button type="button" aria-label="Aproximar" onClick={() => zoomBy(1.6)} disabled={view.k >= MAX_MANUAL_ZOOM}>
+              +
+            </button>
+            <button type="button" aria-label="Afastar" onClick={() => zoomBy(1 / 1.6)} disabled={!zoomedIn}>
+              −
+            </button>
+            <button type="button" aria-label="Ver o mapa inteiro" onClick={resetZoom} disabled={!zoomedIn}>
+              ⟲
+            </button>
+          </div>
+
+          {focusedCountry && (
+            <button type="button" className={styles.zoomLabel} onClick={resetZoom}>
+              <span aria-hidden>←</span> {focusedCountry.name}
+            </button>
+          )}
 
           <div className={styles.legend}>
             <span className={styles.legendSwatch} /> Países com guia
