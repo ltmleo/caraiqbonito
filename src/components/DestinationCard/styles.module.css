@@ -1,0 +1,86 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none !important;
+}
+
+.card:hover {
+  color: inherit;
+}
+
+.media {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--cqb-rule);
+  margin-bottom: 0.7rem;
+}
+
+.media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  color: transparent; /* hide alt text if the image fails */
+  transition: transform 0.5s ease;
+}
+
+.card:hover .media img {
+  transform: scale(1.04);
+}
+
+.soon {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 3px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  background: var(--cqb-paper);
+  color: var(--cqb-ink);
+}
+
+.meta {
+  font-size: 0.78rem;
+  color: var(--cqb-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.name {
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0.1rem 0 0.3rem;
+  color: var(--cqb-ink);
+}
+
+.card:hover .name {
+  color: var(--cqb-accent);
+}
+
+.tagline {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--cqb-muted);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (max-width: 560px) {
+  .name {
+    font-size: 1.1rem;
+  }
+
+  .tagline {
+    display: none;
+  }
+}

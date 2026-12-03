@@ -8,6 +8,13 @@
 
 /* ─── Design Tokens ──────────────────────────────────────────────── */
 :root {
+  /* Editorial palette (home, catálogo, cards) */
+  --cqb-paper: #F7F2E8;
+  --cqb-ink: #2B2118;
+  --cqb-muted: #6F6253;
+  --cqb-rule: #E3D9C7;
+  --cqb-accent: #B4532A;
+
   /* Brand Colors — from logo */
   --cqb-orange: #C4622D;
   --cqb-orange-dark: #A84E22;
@@ -43,7 +50,7 @@
   --ifm-code-font-size: 90%;
 
   /* Background & Text */
-  --ifm-background-color: #FDFAF4;
+  --ifm-background-color: #F7F2E8;
   --ifm-background-surface-color: #F5EDD3;
   --ifm-font-color-base: var(--cqb-brown);
 
@@ -75,6 +82,12 @@
 
 /* ─── Dark Mode ──────────────────────────────────────────────────── */
 [data-theme='dark'] {
+  --cqb-paper: #1B1612;
+  --cqb-ink: #EFE6D6;
+  --cqb-muted: #B3A58F;
+  --cqb-rule: #3A3027;
+  --cqb-accent: #E0926A;
+
   --ifm-color-primary: var(--cqb-orange-light);
   --ifm-color-primary-dark: var(--cqb-orange);
   --ifm-color-primary-darker: var(--cqb-orange-dark);
@@ -126,16 +139,30 @@ h3 {
 }
 
 /* ─── Navbar ─────────────────────────────────────────────────────── */
+/* Solid on purpose: a backdrop-filter here would trap the mobile menu
+   (.navbar-sidebar is position: fixed inside the navbar) */
 .navbar {
-  background-color: rgba(28, 20, 12, 0.82);
-  backdrop-filter: blur(14px) saturate(1.4);
-  -webkit-backdrop-filter: blur(14px) saturate(1.4);
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
-  border-bottom: 1px solid rgba(196, 98, 45, 0.45);
+  box-shadow: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.25);
 }
 
-[data-theme='dark'] .navbar {
-  background-color: rgba(18, 13, 7, 0.8);
+/* Mobile menu */
+.navbar-sidebar {
+  background-color: var(--cqb-paper);
+}
+
+.navbar-sidebar__brand {
+  background-color: var(--ifm-navbar-background-color);
+}
+
+.navbar-sidebar .menu__link {
+  color: var(--cqb-ink);
+  font-size: 1rem;
+  padding: 0.6rem 0.75rem;
+}
+
+.navbar-sidebar .menu__link--active {
+  color: var(--cqb-accent);
 }
 
 /* Toggle claro/escuro — sempre visível contra navbar marrom */
@@ -310,8 +337,16 @@ h3 {
 }
 
 /* ─── Footer ─────────────────────────────────────────────────────── */
-.footer {
-  border-top: 3px solid var(--cqb-orange-dark);
+.footer,
+.footer--dark {
+  --ifm-footer-background-color: #2B2118;
+  --ifm-footer-link-color: var(--cqb-cream-light);
+  --ifm-footer-title-color: var(--cqb-cream);
+  background-color: var(--ifm-footer-background-color);
+}
+
+[data-theme='dark'] .footer--dark {
+  --ifm-footer-background-color: #120D07;
 }
 
 .footer__title {
