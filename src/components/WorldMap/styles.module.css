@@ -1,214 +1,194 @@
-/* ─── Interactive world map hero ─────────────────────────────────── */
+/* ─── Home map: a light, printed-atlas look ──────────────────────── */
 .mapHero {
-  --map-ocean-center: #23303a;
-  --map-ocean-edge: #131b22;
-  --map-land: #3a3128;
-  --map-land-stroke: #54473a;
-  --map-text: #EDD8A0;
+  --map-sea: #DCE4E1;
+  --map-grid: rgba(43, 33, 24, 0.07);
+  --map-land: #F3ECDD;
+  --map-land-hover: #E9DFCB;
+  --map-border: #C9BBA1;
+  --map-visited: #C4622D;
+  --map-visited-hover: #A84E22;
+  --map-pin: #2B2118;
+  --map-pin-ring: #FFFFFF;
 
-  position: relative;
-  overflow: hidden;
-  padding: 3rem 0;
-  color: var(--map-text);
-  background:
-    radial-gradient(1200px 500px at 15% -10%, rgba(196, 98, 45, 0.28), transparent 60%),
-    radial-gradient(900px 500px at 100% 110%, rgba(74, 103, 65, 0.3), transparent 60%),
-    #120D07;
+  background: var(--cqb-paper);
+  color: var(--cqb-ink);
+  padding: 3rem 0 3.5rem;
+  border-bottom: 1px solid var(--cqb-rule);
+}
+
+[data-theme='dark'] .mapHero {
+  --map-sea: #17201F;
+  --map-grid: rgba(255, 255, 255, 0.05);
+  --map-land: #2C2620;
+  --map-land-hover: #362F28;
+  --map-border: #4A4036;
+  --map-visited: #C4622D;
+  --map-visited-hover: #D4784A;
+  --map-pin: #F7F2E8;
+  --map-pin-ring: #1B1612;
 }
 
 .inner {
-  max-width: 1440px;
+  max-width: 1320px;
   margin: 0 auto;
   padding: 0 1.5rem;
   display: grid;
-  grid-template-columns: minmax(280px, 360px) 1fr;
+  grid-template-columns: minmax(260px, 320px) 1fr;
+  gap: 3rem;
   align-items: center;
-  gap: 2.5rem;
 }
 
-.intro {
-  text-align: left;
-}
-
-@media (max-width: 1100px) {
-  .inner {
-    grid-template-columns: 1fr;
-    gap: 1.75rem;
-  }
-
-  .intro {
-    text-align: center;
-    max-width: 640px;
-    margin: 0 auto;
-  }
-
-  .intro .stats,
-  .intro .toolbar {
-    justify-content: center;
-  }
-}
-
-.eyebrow {
-  display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: #E0926A;
-  padding: 0.35rem 0.9rem;
-  border: 1px solid rgba(224, 146, 106, 0.35);
-  border-radius: 100px;
-  background: rgba(196, 98, 45, 0.08);
-  margin-bottom: 1.25rem;
-}
-
+/* ─── Intro text ─────────────────────────────────────────────────── */
 .title {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: clamp(2.4rem, 5vw, 3.8rem);
-  font-weight: 900;
-  line-height: 1.05;
-  color: var(--map-text);
+  font-family: var(--ifm-heading-font-family);
+  font-size: clamp(2rem, 4vw, 2.9rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+  color: var(--cqb-ink);
   margin: 0 0 1rem;
 }
 
-.title em {
-  font-style: italic;
-  background: linear-gradient(120deg, #E0926A, #C4622D 60%, #EDD8A0);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
-
 .subtitle {
-  font-size: 1.08rem;
+  font-size: 1.02rem;
   line-height: 1.6;
-  color: rgba(237, 216, 160, 0.72);
-  margin: 0 0 1.5rem;
+  color: var(--cqb-muted);
+  margin: 0 0 1rem;
 }
 
 .stats {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  padding: 0;
-  margin: 0;
-}
-
-.stats li {
-  padding: 0.45rem 1rem;
-  border-radius: 100px;
-  background: rgba(237, 216, 160, 0.06);
-  border: 1px solid rgba(237, 216, 160, 0.14);
   font-size: 0.9rem;
-  color: rgba(237, 216, 160, 0.8);
-  margin: 0;
+  color: var(--cqb-muted);
+  margin: 0 0 1.75rem;
 }
 
-.stats strong {
-  color: #fff;
-  font-size: 1.05rem;
-  margin-right: 0.15rem;
-}
-
-/* ─── Region chips ───────────────────────────────────────────────── */
-.toolbar {
+/* Region tabs: plain text with an underline */
+.tabs {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1.75rem;
+  gap: 1.5rem;
+  border-bottom: 1px solid var(--cqb-rule);
 }
 
-.chip,
-.chipActive {
+.tab,
+.tabActive {
   font: inherit;
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   font-weight: 600;
-  padding: 0.5rem 1.1rem;
-  border-radius: 100px;
+  padding: 0.5rem 0;
+  margin-bottom: -1px;
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
   cursor: pointer;
-  transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  color: var(--cqb-muted);
 }
 
-.chip {
-  color: rgba(237, 216, 160, 0.85);
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(237, 216, 160, 0.18);
+.tab:hover {
+  color: var(--cqb-ink);
 }
 
-.chip:hover {
-  background: rgba(255, 255, 255, 0.09);
-  transform: translateY(-1px);
-}
-
-.chipActive {
-  color: #fff;
-  background: linear-gradient(135deg, #C4622D, #A84E22);
-  border: 1px solid transparent;
-  box-shadow: 0 6px 20px rgba(196, 98, 45, 0.35);
-}
-
-.chip:focus-visible,
-.chipActive:focus-visible {
-  outline: 2px solid #EDD8A0;
-  outline-offset: 2px;
+.tabActive {
+  color: var(--cqb-ink);
+  border-bottom-color: var(--cqb-accent);
 }
 
 /* ─── Map ────────────────────────────────────────────────────────── */
 .mapFrame {
   position: relative;
-  border-radius: 28px;
+  min-width: 0;
+}
+
+.viewport {
+  position: relative;
+  border-radius: 8px;
   overflow: hidden;
-  border: 1px solid rgba(237, 216, 160, 0.12);
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), inset 0 0 0 1px rgba(255, 255, 255, 0.02);
-  background: var(--map-ocean-edge);
+  border: 1px solid var(--cqb-rule);
+  background: var(--map-sea);
 }
 
 .svg {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 1000 / 520;
+  /* One finger scrolls the page; pinch-zoom is handled by the map */
+  touch-action: pan-x pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
 }
 
-.zoomLayer {
+.svgZoomed {
+  cursor: grab;
+}
+
+.svgDragging {
+  cursor: grabbing;
+}
+
+.zoomLayer,
+.pinLayer {
   transform-origin: 0 0;
-  transition: transform 0.9s cubic-bezier(0.65, 0, 0.35, 1);
+  transition: transform 0.7s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.svgDragging .zoomLayer,
+.svgDragging .pinLayer {
+  transition: none;
+}
+
+.sea {
+  fill: var(--map-sea);
 }
 
 .graticule {
   fill: none;
-  stroke: rgba(237, 216, 160, 0.06);
+  stroke: var(--map-grid);
   stroke-width: 0.6;
   vector-effect: non-scaling-stroke;
 }
 
 .country,
-.countryVisited,
-.countryActive {
+.countryVisited {
+  stroke: var(--map-border);
   stroke-width: 0.6;
   stroke-linejoin: round;
   vector-effect: non-scaling-stroke;
-  transition: fill 0.3s ease;
+  cursor: zoom-in;
+  transition: fill 0.2s ease;
 }
 
 .country {
   fill: var(--map-land);
-  stroke: var(--map-land-stroke);
 }
 
 .countryVisited {
-  fill: url(#cqb-visited);
-  stroke: #F0B48F;
-  cursor: pointer;
-  filter: drop-shadow(0 0 6px rgba(196, 98, 45, 0.55));
+  fill: var(--map-visited);
+  stroke: var(--cqb-paper);
 }
 
-.countryVisited:hover,
+@media (hover: hover) {
+  .country:hover {
+    fill: var(--map-land-hover);
+  }
+
+  .countryVisited:hover {
+    fill: var(--map-visited-hover);
+  }
+}
+
 .countryActive {
-  fill: #EDB898;
-  stroke: #fff;
-  cursor: pointer;
-  filter: drop-shadow(0 0 10px rgba(224, 146, 106, 0.8));
+  fill: var(--map-visited-hover);
+}
+
+.countryFocused {
+  stroke: var(--map-pin);
+  stroke-width: 1.2;
+}
+
+.svgDragging .country,
+.svgDragging .countryVisited {
+  cursor: grabbing;
 }
 
 /* Pins */
@@ -218,121 +198,154 @@
   outline: none;
 }
 
+.pinHit {
+  fill: transparent;
+}
+
 .pinDot {
-  fill: #EDD8A0;
-  stroke: #3B2A1A;
+  fill: var(--map-pin);
+  stroke: var(--map-pin-ring);
   stroke-width: 2;
-  transition: fill 0.2s ease;
 }
 
-.pinActive .pinDot,
-.pin:hover .pinDot,
-.pin:focus-visible .pinDot {
-  fill: #fff;
+.pinActive .pinDot {
+  fill: var(--map-visited);
+  stroke-width: 2.5;
 }
 
-.pinPulse {
-  fill: rgba(237, 216, 160, 0.35);
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: pulse 2.4s ease-out infinite;
+.pin:focus-visible .pinDot,
+.pinActive:focus-visible .pinDot {
+  stroke: var(--cqb-accent);
+  stroke-width: 3;
 }
 
-.pinActive .pinPulse {
-  fill: rgba(255, 255, 255, 0.5);
+.clusterDot {
+  fill: var(--map-pin);
+  stroke: var(--map-pin-ring);
+  stroke-width: 2;
 }
 
-@keyframes pulse {
-  0% {
-    transform: scale(0.4);
-    opacity: 0.9;
-  }
+.pinActive .clusterDot {
+  fill: var(--map-visited);
+}
 
-  100% {
-    transform: scale(1.6);
-    opacity: 0;
-  }
+.clusterCount {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  fill: var(--map-pin-ring);
+  text-anchor: middle;
+  pointer-events: none;
 }
 
 .pinLabel {
   font-family: 'Inter', system-ui, sans-serif;
   font-size: 12px;
   font-weight: 600;
-  fill: #fff;
-  text-anchor: middle;
+  fill: var(--map-pin);
   paint-order: stroke;
-  stroke: rgba(18, 13, 7, 0.85);
-  stroke-width: 3px;
+  stroke: var(--map-land);
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
   pointer-events: none;
 }
 
-.legend {
+/* ─── Overlays ───────────────────────────────────────────────────── */
+.back,
+.controls button {
+  font: inherit;
+  color: var(--cqb-ink);
+  background: var(--cqb-paper);
+  border: 1px solid var(--cqb-rule);
+  cursor: pointer;
+}
+
+.back {
   position: absolute;
-  bottom: 1rem;
-  right: 1rem;
+  left: 0.75rem;
+  bottom: 0.75rem;
+  max-width: calc(100% - 6rem);
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.controls {
+  position: absolute;
+  right: 0.75rem;
+  bottom: 0.75rem;
   display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.78rem;
-  color: rgba(237, 216, 160, 0.8);
-  padding: 0.4rem 0.75rem;
-  border-radius: 100px;
-  background: rgba(18, 13, 7, 0.6);
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(237, 216, 160, 0.12);
 }
 
-.legendSwatch {
-  width: 12px;
-  height: 12px;
-  border-radius: 3px;
-  background: linear-gradient(135deg, #E0926A, #C4622D);
+.controls button {
+  width: 36px;
+  height: 36px;
+  font-size: 1.2rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
 }
 
-/* ─── Selected destination card ──────────────────────────────────── */
+.controls button:first-child {
+  border-radius: 4px 0 0 4px;
+}
+
+.controls button:last-child {
+  border-radius: 0 4px 4px 0;
+  border-left: none;
+}
+
+.back:hover,
+.controls button:hover:not(:disabled) {
+  border-color: var(--cqb-muted);
+}
+
+.controls button:disabled {
+  color: var(--cqb-muted);
+  opacity: 0.5;
+  cursor: default;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: var(--cqb-muted);
+  margin: 0.5rem 0 0;
+}
+
+/* ─── Selected destination ───────────────────────────────────────── */
 .card {
   position: absolute;
-  left: 1.25rem;
-  top: 1.25rem;
-  width: 340px;
+  left: 0.75rem;
+  top: 0.75rem;
+  width: 320px;
   display: flex;
-  gap: 0.9rem;
-  padding: 0.75rem;
-  border-radius: 20px;
-  background: rgba(24, 18, 12, 0.78);
-  backdrop-filter: blur(14px) saturate(1.3);
-  border: 1px solid rgba(237, 216, 160, 0.16);
-  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
-  color: var(--map-text);
+  gap: 0.85rem;
+  padding: 0.7rem;
+  border-radius: 6px;
+  background: var(--cqb-paper);
+  border: 1px solid var(--cqb-rule);
+  box-shadow: 0 6px 18px rgba(43, 33, 24, 0.12);
+  color: var(--cqb-ink);
   text-decoration: none !important;
-  animation: cardIn 0.35s ease;
-  transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
 .card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(224, 146, 106, 0.6);
-  color: var(--map-text);
-}
-
-@keyframes cardIn {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
-  }
-
-  to {
-    opacity: 1;
-    transform: none;
-  }
+  color: var(--cqb-ink);
+  border-color: var(--cqb-muted);
 }
 
 .cardImage {
-  width: 96px;
-  height: 112px;
+  width: 92px;
+  height: 104px;
   flex-shrink: 0;
-  border-radius: 14px;
+  border-radius: 4px;
   object-fit: cover;
+  background: var(--cqb-rule);
+  color: transparent;
 }
 
 .cardBody {
@@ -341,30 +354,23 @@
   min-width: 0;
 }
 
-.cardCountry {
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: rgba(237, 216, 160, 0.65);
-}
-
-.cardDays {
-  margin-left: 0.35rem;
+.cardMeta {
+  font-size: 0.78rem;
+  color: var(--cqb-muted);
 }
 
 .cardName {
-  font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.45rem;
+  font-family: var(--ifm-heading-font-family);
+  font-size: 1.35rem;
   font-weight: 700;
-  color: #fff;
   line-height: 1.2;
-  margin: 0.15rem 0 0.25rem;
+  margin: 0.1rem 0 0.25rem;
 }
 
 .cardTagline {
-  font-size: 0.82rem;
-  line-height: 1.4;
-  color: rgba(237, 216, 160, 0.75);
+  font-size: 0.83rem;
+  line-height: 1.45;
+  color: var(--cqb-muted);
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -373,69 +379,67 @@
 
 .cardCta {
   margin-top: auto;
-  padding-top: 0.4rem;
+  padding-top: 0.35rem;
   font-size: 0.85rem;
-  font-weight: 700;
-  color: #E0926A;
+  font-weight: 600;
+  color: var(--cqb-accent);
+}
+
+/* ─── Narrow screens ─────────────────────────────────────────────── */
+@media (max-width: 1100px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .intro {
+    max-width: 620px;
+  }
 }
 
 @media (max-width: 768px) {
   .mapHero {
-    padding: 2.5rem 0;
+    padding: 1.75rem 0 2rem;
   }
 
   .inner {
     padding: 0 1rem;
+    gap: 1.25rem;
+  }
+
+  .title {
+    margin-bottom: 0.6rem;
+  }
+
+  .subtitle {
+    font-size: 0.98rem;
+    margin-bottom: 0.5rem;
   }
 
   .stats {
-    gap: 0.5rem;
-  }
-
-  .stats li {
-    padding: 0.35rem 0.8rem;
-    font-size: 0.82rem;
-  }
-
-  .mapFrame {
-    border-radius: 18px;
-    overflow: visible;
-    background: transparent;
-    border: none;
-    box-shadow: none;
+    margin-bottom: 1rem;
   }
 
   .svg {
-    border-radius: 18px;
-    border: 1px solid rgba(237, 216, 160, 0.12);
-    background: var(--map-ocean-edge);
-  }
-
-  .legend {
-    top: 0.6rem;
-    bottom: auto;
-    right: 0.6rem;
+    aspect-ratio: 1 / 1;
   }
 
   .card {
-    position: relative;
-    left: auto;
-    top: auto;
-    width: 100%;
-    margin-top: 1rem;
+    position: static;
+    width: auto;
+    margin-top: 0.75rem;
+    box-shadow: none;
+  }
+
+  .cardImage {
+    width: 84px;
+    height: 84px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-
   .zoomLayer,
-  .card {
+  .pinLayer {
     transition: none;
-    animation: none;
-  }
-
-  .pinPulse {
-    animation: none;
-    opacity: 0.4;
   }
 }
