@@ -6,6 +6,7 @@ import Heading from '@theme/Heading';
 
 import WorldMap from '@site/src/components/WorldMap';
 import DestinationCard from '@site/src/components/DestinationCard';
+import SocialBanner from '@site/src/components/SocialBanner';
 import { catalogueData } from '@site/src/data/catalogueData';
 import styles from './index.module.css';
 
@@ -105,6 +106,7 @@ export default function Home(): ReactNode {
         <Guides />
         <WhatsInside />
         <Compare />
+        <SocialBanner />
       </main>
     </Layout>
   );
