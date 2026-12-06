@@ -68,7 +68,7 @@
   color: var(--cqb-ink);
 }
 
-.tabActive {
+.tabs .tabActive {
   color: var(--cqb-ink);
   border-bottom-color: var(--cqb-accent);
 }

@@ -81,7 +81,7 @@
 }
 
 /* ─── Dark Mode ──────────────────────────────────────────────────── */
-[data-theme='dark'] {
+html[data-theme='dark'] {
   --cqb-paper: #1B1612;
   --cqb-ink: #EFE6D6;
   --cqb-muted: #B3A58F;
@@ -461,4 +461,101 @@ div[class*=' colorModeToggle'] svg {
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* ─── Destination pages: quieter Docusaurus chrome ───────────────── */
+.theme-doc-sidebar-container {
+  border-right-color: var(--cqb-rule) !important;
+}
+
+.theme-doc-sidebar-menu {
+  font-size: 0.92rem;
+}
+
+.theme-doc-sidebar-menu .menu__link {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+  color: var(--cqb-muted);
+}
+
+.theme-doc-sidebar-menu .menu__link--active {
+  color: var(--cqb-ink) !important;
+}
+
+.theme-doc-sidebar-menu .menu__list-item-collapsible:hover,
+.theme-doc-sidebar-menu .menu__link:hover {
+  background: none;
+  color: var(--cqb-ink);
+}
+
+.theme-doc-sidebar-menu .menu__list-item-collapsible--active {
+  background: none;
+}
+
+.menu__caret::before,
+.menu__link--sublist-caret::after {
+  opacity: 0.45;
+  background-size: 1.6rem 1.6rem;
+}
+
+/* Table of contents */
+.table-of-contents {
+  font-size: 0.85rem;
+  border-left: 1px solid var(--cqb-rule) !important;
+}
+
+.table-of-contents__link {
+  color: var(--cqb-muted);
+}
+
+.table-of-contents__link:hover,
+.table-of-contents__link--active {
+  color: var(--cqb-ink);
+  font-weight: 600;
+}
+
+/* "Nesta página" on phones */
+.theme-doc-toc-mobile {
+  background: none !important;
+  border: 1px solid var(--cqb-rule);
+  border-radius: 4px;
+}
+
+/* Previous / next */
+.pagination-nav {
+  margin-top: 3rem;
+}
+
+.pagination-nav__link {
+  border: 0;
+  border-top: 1px solid var(--cqb-rule);
+  border-radius: 0;
+  padding: 1rem 0;
+  background: none;
+}
+
+.pagination-nav__link:hover {
+  border-color: var(--cqb-accent);
+}
+
+.pagination-nav__sublabel {
+  color: var(--cqb-muted);
+  font-weight: 400;
+  font-size: 0.8rem;
+}
+
+.pagination-nav__label {
+  font-family: var(--ifm-heading-font-family);
+  color: var(--cqb-ink);
+}
+
+/* "Editar esta página" / last updated */
+.theme-doc-footer {
+  font-size: 0.85rem;
+}
+
+/* Generated index pages (Atrações) */
+.generatedIndexPage_vN6x h1,
+[class*='generatedIndexPage'] header h1 {
+  font-size: clamp(2.2rem, 5vw, 2.9rem);
 }

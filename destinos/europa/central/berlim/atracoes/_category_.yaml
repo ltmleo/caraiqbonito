@@ -1,2 +1,8 @@
 label: 'Atrações'
 collapsed: true
+position: 1
+link:
+  type: generated-index
+  slug: /europa/central/berlim/atracoes
+  title: 'Atrações de Berlim'
+  description: 'Cada atração com o que esperar, quanto custa, se precisa reservar e quanto tempo leva a visita.'
