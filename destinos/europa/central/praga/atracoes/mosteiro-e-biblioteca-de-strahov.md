@@ -1,9 +1,9 @@
 ---
 title: Mosteiro e Biblioteca de Strahov
-sidebar_label: 📚 Mosteiro e Biblioteca de Strahov
+sidebar_label: Mosteiro e Biblioteca de Strahov
 ---
 
-# 📚 Mosteiro e Biblioteca de Strahov
+# Mosteiro e Biblioteca de Strahov
 
 No topo da colina acima de Malá Strana, antes de chegar ao Castelo, fica o Mosteiro Strahov — e dentro dele, duas das salas de biblioteca mais bonitas que existem. A Sala Teológica e a Sala Filosófica, com seus tetos pintados em afresco e as prateleiras de livros do chão até o teto, são do tipo de beleza que faz você entender por que as pessoas passam a vida estudando humanidades.
 
@@ -11,7 +11,7 @@ No topo da colina acima de Malá Strana, antes de chegar ao Castelo, fica o Most
 
 Os livros são reais — mais de 200 mil volumes datando do século IX ao XIX —, e você pode vê-los de perto (embora não tocá-los). A entrada é paga, mas vale cada coroa. Combine a visita com um copo de cerveja nos jardins do mosteiro, com vista para os telhados de Praga: a Strahov também tem sua própria micro-cervejaria.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Mosteiro+Strahov+Praga)
+[Fotos no Google Maps](https://www.google.com/maps/search/Mosteiro+Strahov+Praga)
 
 ---
 

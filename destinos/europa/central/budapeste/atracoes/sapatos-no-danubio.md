@@ -1,9 +1,9 @@
 ---
 title: Sapatos no Danúbio (*Cipők a Duna-parton*)
-sidebar_label: 👞 Sapatos no Danúbio
+sidebar_label: Sapatos no Danúbio
 ---
 
-# 👞 Sapatos no Danúbio (*Cipők a Duna-parton*)
+# Sapatos no Danúbio (*Cipők a Duna-parton*)
 
 Sessenta pares de sapatos de ferro fundido enfileirados na calçada de pedra à beira do Danúbio, a poucos metros do Parlamento. Sapatos de homem, de mulher, de criança — de diferentes tamanhos e estilos, todos voltados para o rio. Criado em 2005 pelo escultor Can Togay e pelo diretor de cinema Gyula Pauer, o memorial marca o local onde, entre 1944 e 1945, membros das Cruzes de Ferro (*Nyilaskeresztesek*) — a milícia fascista húngara — alinhavam suas vítimas judias na margem do Danúbio, mandavam que tirassem os sapatos (que tinham valor e seriam reutilizados), e atiravam nelas. Os corpos caíam diretamente no rio.
 
@@ -13,7 +13,7 @@ O memorial é deliberadamente discreto — sem letreiros, sem explicações, sem
 
 Não é uma atração turística comum. É um ato de memória que a cidade decidiu colocar no seu caminho mais movimentado — para que ninguém passe sem ter a oportunidade de lembrar.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Sapatos+Danubio+Memorial+Budapeste+Cipo+Duna)
+[Fotos no Google Maps](https://www.google.com/maps/search/Sapatos+Danubio+Memorial+Budapeste+Cipo+Duna)
 
 ---
 

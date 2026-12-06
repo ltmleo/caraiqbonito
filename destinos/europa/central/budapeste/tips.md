@@ -1,8 +1,8 @@
-# 💡 Dicas
+# Dicas
 
-> **Resumo:** 💶 Budapeste usa o florim húngaro — não o euro —, e essa é a dica mais importante: quem não troca para a moeda local paga mais caro. Com o câmbio certo, a cidade é surpreendentemente acessível. 🚆💰🇭🇺✨
+> **Resumo:** Budapeste usa o florim húngaro — não o euro —, e essa é a dica mais importante: quem não troca para a moeda local paga mais caro. Com o câmbio certo, a cidade é surpreendentemente acessível.
 
-## 🚆 Chegando e se locomovendo
+## Chegando e se locomovendo
 
 O **Aeroporto Internacional Ferenc Liszt** (*Budapest Liszt Ferenc Nemzetközi Repülőtér*) fica a cerca de 20 km do centro. As principais opções:
 
@@ -17,9 +17,9 @@ Dentro da cidade, o **transporte público de Budapeste (BKK)** é integrado e co
 - 24h: ~2.500 HUF (~€6,30) / 72h: ~5.500 HUF (~€14)
 - **Budapest Card**: transporte ilimitado + entrada gratuita em vários museus + descontos em atrações e restaurantes. Vale a pena para visitas de 2+ dias com roteiro intenso.
 
-⚠️ **ATENÇÃO — validação obrigatória:** Não há catracas na maioria dos acessos. Os bilhetes precisam ser **validados antes do embarque** nas caixinhas laranjas das estações ou nos validadores dentro dos veículos. Fiscais de uniforme e à paisana circulam constantemente e a multa por bilhete não validado é pesada — pode chegar a 16.000 HUF (~€40) na hora, com agravamento se pago depois.
+**ATENÇÃO — validação obrigatória:** Não há catracas na maioria dos acessos. Os bilhetes precisam ser **validados antes do embarque** nas caixinhas laranjas das estações ou nos validadores dentro dos veículos. Fiscais de uniforme e à paisana circulam constantemente e a multa por bilhete não validado é pesada — pode chegar a 16.000 HUF (~€40) na hora, com agravamento se pago depois.
 
-## 📅 Melhor época para visitar
+## Melhor época para visitar
 
 **Primavera (abril–junho):** Excelente. Temperaturas de 15°C a 24°C, jardins floridos, terraços de café ao ar livre, movimento turístico ainda suportável. O **Festival da Primavera de Budapeste** (abril) é um dos maiores festivais de artes clássicas da Europa.
 
@@ -29,16 +29,16 @@ Dentro da cidade, o **transporte público de Budapeste (BKK)** é integrado e co
 
 **Inverno (dezembro–março):** Frio real (pode chegar a -10°C com neve). Os **mercados de Natal** na Praça Vörösmarty e na Basílica são muito bonitos e aconchegantes. As termas ganham uma atmosfera completamente diferente no frio — o vapor subindo das piscinas externas com neve ao redor é uma das experiências mais memoráveis da cidade.
 
-## 💶 Dinheiro e pagamentos
+## Dinheiro e pagamentos
 
 A Hungria **não usa o euro**. A moeda oficial é o **Florim Húngaro (HUF ou Ft)**.
 
-### 💳 Cartões e Câmbio (Wise e Nomad)
+### Cartões e Câmbio (Wise e Nomad)
 *   **Wise e Nomad:** São fundamentais em Budapeste. A aceitação é alta, mas a moeda local (HUF) tem números grandes que podem confundir.
 *   **Dica:** Sempre pague em **HUF** na maquininha. Nunca aceite a conversão para Euro ou BRL que a máquina oferecer (DCC).
 *   **Dinheiro vivo:** É bom ter uns 5.000-10.000 HUF para mercados locais e alguns "ruin pubs" menores.
 
-### 🏧 Saques e ATMs
+### Saques e ATMs
 *   **FUJA dos ATMs da Euronet:** Eles são "pragas" turísticas em Budapeste com taxas e conversões absurdas.
 *   **Onde sacar:** Use caixas de bancos oficiais como **OTP Bank**, **Erste** ou **Raiffeisen**.
 
@@ -49,7 +49,7 @@ A Hungria **não usa o euro**. A moeda oficial é o **Florim Húngaro (HUF ou Ft
 - Ingresso Parlamento (tour guiado): ~8.000 HUF (~€20)
 - Ópera Estatal (ingresso de pé): a partir de ~1.500 HUF (~€4)
 
-## 🗣️ Idioma
+## Idioma
 
 O idioma oficial é o **húngaro** (*Magyar*) — língua fino-úgrica sem qualquer parentesco com o alemão, o eslovaco ou qualquer outra língua que você provavelmente conheça. É considerada uma das línguas mais difíceis para falantes de línguas indo-europeias.
 
@@ -57,7 +57,7 @@ O **inglês funciona bem** no centro de Budapeste, hotéis, restaurantes turíst
 
 Palavras úteis em húngaro: *Jó napot* (bom dia), *Köszönöm* (obrigado/a), *Kérem* (por favor), *Elnézést* (com licença), *Mennyibe kerül?* (quanto custa?), *Hol van...?* (onde fica...?), *Egészségedre!* (saúde! — ao brindar). Qualquer tentativa de falar húngaro é recebida com entusiasmo desproporcional pelos locais, que sabem que a língua é difícil.
 
-## 🛡️ Segurança
+## Segurança
 
 Budapeste é uma cidade razoavelmente segura para turistas, com alguns alertas específicos:
 
@@ -69,7 +69,7 @@ Budapeste é uma cidade razoavelmente segura para turistas, com alguns alertas e
 
 Fora esses alertas específicos, Budapeste é segura para caminhar até tarde, inclusive para viajantes solos.
 
-## 📶 Conectividade
+## Conectividade
 
 eSIMs europeus (Airalo, Holafly) funcionam normalmente na Hungria. Wi-Fi disponível em hotéis, cafés e restaurantes sem exceção. Cobertura 4G/5G boa no centro e razoável nos bairros periféricos.
 
@@ -78,7 +78,7 @@ eSIMs europeus (Airalo, Holafly) funcionam normalmente na Hungria. Wi-Fi dispon�
 - *Bolt* — mais popular que Uber para transporte por app em Budapeste
 - *Google Maps* — funciona bem offline
 
-## 🎭 Cultura e etiqueta
+## Cultura e etiqueta
 
 Os húngaros têm uma fama histórica de melancolia (*"o húngaro chora mesmo quando ri"*, diz o ditado) que não se confirma totalmente no cotidiano — mas há uma reserva inicial com estranhos que dá lugar a hospitalidade genuína quando você passa da primeira impressão.
 

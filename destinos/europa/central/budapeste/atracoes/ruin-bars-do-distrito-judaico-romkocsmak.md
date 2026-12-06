@@ -1,9 +1,9 @@
 ---
 title: Ruin Bars do Distrito Judaico — *Romkocsmák*
-sidebar_label: 🍺 Ruin Bars do Distrito Judaico — *Romkocsmák*
+sidebar_label: Ruin Bars do Distrito Judaico — *Romkocsmák*
 ---
 
-# 🍺 Ruin Bars do Distrito Judaico — *Romkocsmák*
+# Ruin Bars do Distrito Judaico — *Romkocsmák*
 
 No início dos anos 2000, um grupo de jovens budapestinos teve uma ideia improvável: pegar os prédios em ruínas que o comunismo havia deixado no Distrito Judaico (VII Distrito) — edifícios com o reboco descascando, janelas quebradas, pátios cheios de mato — e transformá-los em bares. Sem reforma. Sem design cuidadoso. Com sofás velhos, lâmpadas expostas, paredes cobertas de grafite e arte aleatória, plantas crescendo por onde havia fissuras.
 
@@ -13,7 +13,7 @@ O resultado foi o fenômeno dos *romkocsmák* ("bares em ruínas"), e o mais fam
 
 Outros dignos de visita: **Élesztőház** (cerveja artesanal húngara, ambiente mais íntimo), **Doboz** (maior, mais clube, com DJ), **Instant-Fogas** (imenso, festas noturnas disputadas). Para explorar vários numa noite, um *pub crawl* guiado é uma boa opção — e você sai conhecendo gente.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Szimpla+Kert+ruin+bar+Budapeste)
+[Fotos no Google Maps](https://www.google.com/maps/search/Szimpla+Kert+ruin+bar+Budapeste)
 
 ---
 

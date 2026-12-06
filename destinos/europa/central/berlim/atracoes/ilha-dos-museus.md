@@ -1,9 +1,9 @@
 ---
 title: Ilha dos Museus (Museumsinsel)
-sidebar_label: 🏛️ Ilha dos Museus
+sidebar_label: Ilha dos Museus
 ---
 
-# 🏛️ Ilha dos Museus (Museumsinsel)
+# Ilha dos Museus (Museumsinsel)
 
 <AttractionInfo paid={true} price="€10–15 por museu · €24 passe diário" reservation={true} reservationLink="museumsinsel-berlin.de" reservationUrl="https://www.smb.museum/en/museums-institutions/museumsisland-berlin/tickets/" duration="Dia inteiro" />
 

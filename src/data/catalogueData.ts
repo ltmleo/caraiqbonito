@@ -9,7 +9,7 @@ export const catalogueData = [
   {
     "continent": "Américas",
     "slug": "americas",
-    "icon": "⛰",
+    "icon": "",
     "categories": [
       {
         "name": "Brasil",
@@ -18,7 +18,7 @@ export const catalogueData = [
             "name": "Foz do Iguaçu",
             "country": "Brasil",
             "flag": "🇧🇷",
-            "tagline": "As cataratas mais impressionantes do planeta — onde 275 quedas d'água rugem na tríplice fronteira entre Brasil, Argentina e Paraguai.",
+            "tagline": "275 quedas d'água na fronteira entre Brasil, Argentina e Paraguai.",
             "stayDays": "3–4",
             "isoCode": "076",
             "coordinates": {
@@ -39,7 +39,7 @@ export const catalogueData = [
             "name": "El Calafate",
             "country": "Argentina",
             "flag": "🇦🇷",
-            "tagline": "A porta de entrada para a Patagônia gelada — onde o Glaciar Perito Moreno avança e range num silêncio que abala a alma.",
+            "tagline": "A base para ver o Glaciar Perito Moreno, na Patagônia argentina.",
             "stayDays": "3–5",
             "isoCode": "032",
             "coordinates": {
@@ -58,7 +58,7 @@ export const catalogueData = [
   {
     "continent": "Europa",
     "slug": "europa",
-    "icon": "🏰",
+    "icon": "",
     "categories": [
       {
         "name": "Europa Central",
@@ -67,7 +67,7 @@ export const catalogueData = [
             "name": "Berlim",
             "country": "Alemanha",
             "flag": "🇩🇪",
-            "tagline": "A cidade que foi dividida por um muro e reerguida como símbolo da liberdade europeia.",
+            "tagline": "Ficou 28 anos dividida por um muro e se reconstruiu em cima das próprias cicatrizes.",
             "stayDays": "4–6",
             "isoCode": "276",
             "coordinates": {
@@ -83,7 +83,7 @@ export const catalogueData = [
             "name": "Bratislava",
             "country": "Eslováquia",
             "flag": "🇸🇰",
-            "tagline": "A menor capital da UE que cabe numa tarde — e surpreende quem fica mais tempo.",
+            "tagline": "A menor capital da União Europeia. Dá para ver numa tarde, mas vale dormir uma noite.",
             "stayDays": "1–3",
             "isoCode": "703",
             "coordinates": {
@@ -99,7 +99,7 @@ export const catalogueData = [
             "name": "Budapeste",
             "country": "Hungria",
             "flag": "🇭🇺",
-            "tagline": "Duas cidades separadas por um rio e reunidas por uma história épica — a rainha do Danúbio.",
+            "tagline": "Buda e Peste, uma de cada lado do Danúbio, viraram uma cidade só em 1873.",
             "stayDays": "3–5",
             "isoCode": "348",
             "coordinates": {
@@ -115,7 +115,7 @@ export const catalogueData = [
             "name": "Praga",
             "country": "República Tcheca",
             "flag": "🇨🇿",
-            "tagline": "A cidade que sobreviveu a guerras e regimes sem perder uma única torre gótica — a mais bela da Europa Central.",
+            "tagline": "Passou por duas guerras e pelo comunismo sem perder as torres góticas.",
             "stayDays": "3–5",
             "isoCode": "203",
             "coordinates": {
@@ -131,7 +131,7 @@ export const catalogueData = [
             "name": "Viena",
             "country": "Áustria",
             "flag": "🇦🇹",
-            "tagline": "A capital dos impérios que transformou o poder em música, arte e café — e nunca mais parou.",
+            "tagline": "A capital dos Habsburgo, de Mozart e dos cafés onde se passa a tarde inteira.",
             "stayDays": "3–5",
             "isoCode": "040",
             "coordinates": {
@@ -152,7 +152,7 @@ export const catalogueData = [
             "name": "Istambul",
             "country": "Turquia",
             "flag": "🇹🇷",
-            "tagline": "A única cidade do mundo em dois continentes — onde o Bósforo divide a Europa da Ásia e une três mil anos de história.",
+            "tagline": "Metade na Europa, metade na Ásia, com o Bósforo no meio.",
             "stayDays": "4–6",
             "isoCode": "792",
             "coordinates": {

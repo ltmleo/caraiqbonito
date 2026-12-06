@@ -1,9 +1,9 @@
 ---
 title: Relógio Astronômico (*Orloj*) e Praça da Cidade Velha
-sidebar_label: 🕰️ Relógio Astronômico
+sidebar_label: Relógio Astronômico
 ---
 
-# 🕰️ Relógio Astronômico (*Orloj*) e Praça da Cidade Velha
+# Relógio Astronômico (*Orloj*) e Praça da Cidade Velha
 
 O Relógio Astronômico de Praga, instalado na torre da Câmara Municipal da Cidade Velha em 1410, é o relógio medieval mais famoso do mundo — e merece o título não pelo espetáculo de hora em hora (que dura menos de 30 segundos e decepciona quem esperava algo grandioso), mas pelo que o relógio *faz*: além de marcar as horas, indica a posição do sol e da lua no céu, as fases lunares, os signos do zodíaco e as horas segundo o tempo babilônico, tcheco e sidéreo — tudo simultaneamente, com um mecanismo de que cerca de 80% são originais do século XV.
 
@@ -14,7 +14,7 @@ A Praça da Cidade Velha ao redor do Orloj é o coração turístico de Praga, e
 ![Relógio Astronômico](https://static.vecteezy.com/ti/fotos-gratis/p2/10592321-o-famoso-relogio-astronomico-em-praga-gratis-foto.jpg)
 
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Relogio+Astronomico+Praga+Orloj)
+[Fotos no Google Maps](https://www.google.com/maps/search/Relogio+Astronomico+Praga+Orloj)
 
 ---
 

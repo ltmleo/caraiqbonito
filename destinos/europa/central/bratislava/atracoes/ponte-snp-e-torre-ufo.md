@@ -1,9 +1,9 @@
 ---
 title: Ponte SNP e Torre UFO
-sidebar_label: 🛸 Ponte SNP e Torre UFO
+sidebar_label: Ponte SNP e Torre UFO
 ---
 
-# 🛸 Ponte SNP e Torre UFO
+# Ponte SNP e Torre UFO
 
 A Ponte SNP (*Most SNP* — "Most" significa ponte, "SNP" é a sigla do Levante Nacional Eslovaco de 1944) foi inaugurada em 1972, é uma das maiores pontes estaiadas do mundo e tem no topo de seu único mastro uma estrutura que parece saída de um filme de ficção científica dos anos 1970 — um disco elíptico a 95 metros de altura sobre o Danúbio, que abriga um restaurante (caro, reserva obrigatória) e uma plataforma de observação com vista de 360° (entrada ~€12–13).
 
@@ -13,7 +13,7 @@ Hoje a Torre UFO é o miradouro mais democrático de Bratislava — a vista abar
 
 ![Ponte SNP e Torre UFO](https://images.unsplash.com/photo-1549487922-beecb12389d4?auto=format&fit=crop&q=80&w=1000)
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Ponte+SNP+Torre+UFO+Bratislava)
+[Fotos no Google Maps](https://www.google.com/maps/search/Ponte+SNP+Torre+UFO+Bratislava)
 
 ---
 

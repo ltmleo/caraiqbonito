@@ -555,7 +555,7 @@ export default function WorldMap() {
               )}
               <span className={styles.cardBody}>
                 <span className={styles.cardMeta}>
-                  {active.flag} {active.country}
+                  {active.country}
                   {active.stayDays && <> · {active.stayDays} dias</>}
                 </span>
                 <span className={styles.cardName}>{active.name}</span>

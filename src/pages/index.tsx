@@ -14,15 +14,6 @@ const destinations = catalogueData.flatMap((continent) =>
   continent.categories.flatMap((category) => category.destinations),
 );
 
-const guideSections = [
-  { title: 'História', text: 'Do começo até hoje, contada sem pressa e com as partes que os folhetos pulam.' },
-  { title: 'Imperdíveis', text: 'O que vale o seu tempo, com horário, preço e se precisa reservar.' },
-  { title: 'Vale a visita', text: 'Para quem tem um dia a mais: bairros, museus menores, bate-voltas.' },
-  { title: 'Comida', text: 'Os pratos típicos, o que pedir e onde provar.' },
-  { title: 'Curiosidades', text: 'Os fatos estranhos que fazem a gente olhar a cidade de outro jeito.' },
-  { title: 'Dicas práticas', text: 'Transporte, dinheiro, clima e os erros que a gente já cometeu.' },
-];
-
 function Guides() {
   return (
     <section className={styles.section}>
@@ -39,33 +30,6 @@ function Guides() {
           {destinations.map((dest) => (
             <DestinationCard key={dest.slug} dest={dest} />
           ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-function WhatsInside() {
-  return (
-    <section className={`${styles.section} ${styles.sectionAlt}`}>
-      <div className="container">
-        <div className={styles.split}>
-          <div>
-            <Heading as="h2" className={styles.sectionTitle}>
-              O que tem em cada guia
-            </Heading>
-            <p className={styles.lead}>
-              Todo destino segue o mesmo roteiro, então dá para comparar uma cidade com a outra.
-            </p>
-          </div>
-          <dl className={styles.list}>
-            {guideSections.map(({ title, text }) => (
-              <div key={title} className={styles.listItem}>
-                <dt>{title}</dt>
-                <dd>{text}</dd>
-              </div>
-            ))}
-          </dl>
         </div>
       </div>
     </section>
@@ -104,7 +68,6 @@ export default function Home(): ReactNode {
       <main className={styles.page}>
         <WorldMap />
         <Guides />
-        <WhatsInside />
         <Compare />
         <SocialBanner />
       </main>

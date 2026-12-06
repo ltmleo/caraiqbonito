@@ -32,14 +32,14 @@ export default function AttractionInfo({
       {/* Pago / Gratuito */}
       {paid !== undefined && (
         <span className={`${styles.badge} ${paid ? styles.paid : styles.free}`}>
-          {paid ? '💳 Pago' : '🆓 Gratuito'}
+          {paid ? 'Pago' : 'Gratuito'}
         </span>
       )}
 
       {/* Preço */}
       {price && (
         <span className={`${styles.badge} ${styles.neutral}`}>
-          🎟️ {price}
+          Ingresso: {price}
         </span>
       )}
 
@@ -47,7 +47,7 @@ export default function AttractionInfo({
       {reservation !== undefined && (
         reservation ? (
           <span className={`${styles.badge} ${styles.warn}`}>
-            📅 Reserva antecipada
+            Reservar antes
             {reservationLink && (
               <>
                 {' · '}
@@ -68,7 +68,7 @@ export default function AttractionInfo({
           </span>
         ) : (
           <span className={`${styles.badge} ${styles.neutral}`}>
-            ✅ Sem reserva
+            Sem reserva
           </span>
         )
       )}
@@ -76,14 +76,14 @@ export default function AttractionInfo({
       {/* Duração */}
       {duration && (
         <span className={`${styles.badge} ${styles.neutral}`}>
-          ⏱️ {duration}
+          Tempo: {duration}
         </span>
       )}
 
       {/* Nota extra */}
       {note && (
         <span className={`${styles.badge} ${styles.neutral}`}>
-          ℹ️ {note}
+          {note}
         </span>
       )}
     </div>

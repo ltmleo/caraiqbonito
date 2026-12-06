@@ -70,7 +70,7 @@ export default function CompareTable() {
 
         {/* Summary Bar */}
         <div className={styles.summaryBar}>
-          <span className={styles.summaryPill}>🆓 {cityData.summary.free}</span>
+          <span className={styles.summaryPill}>{cityData.summary.free}</span>
           <span className={styles.summaryPill}>{cityData.summary.priceRange}</span>
           <span className={styles.summaryPill}>{cityData.summary.avgRating}</span>
         </div>

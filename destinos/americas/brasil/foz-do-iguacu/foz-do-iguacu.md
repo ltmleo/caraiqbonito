@@ -2,14 +2,14 @@
 sidebar_position: 1
 ---
 
-# 🇧🇷 Foz do Iguaçu
+# Foz do Iguaçu
 
 import CityCard from '@site/src/components/DestinyCard';
 import foz from './foz-do-iguacu.json';
 
 <CityCard city={foz} />
 
-> **Em poucas palavras:** 🌊 Foz do Iguaçu é o destino natural mais espetacular do Brasil. Lar das 275 quedas d'água eleitas uma das Sete Maravilhas da Natureza, a cidade é um encontro vibrante entre Brasil, Argentina e Paraguai. 🌈💦🚢✨
+> **Em poucas palavras:** Foz do Iguaçu é o destino natural mais espetacular do Brasil. Lar das 275 quedas d'água eleitas uma das Sete Maravilhas da Natureza, a cidade é um encontro vibrante entre Brasil, Argentina e Paraguai.
 
 ![Foz do Iguaçu Hero](/img/foz_hero.png)
 
@@ -19,7 +19,7 @@ As Cataratas são a razão pela qual Foz existe como destino turístico — mas 
 
 E depois há a própria cidade — que não é o tipo de lugar que entra em roteiros de viagem por si mesma, mas que tem uma identidade genuinamente sui generis: é a quarta cidade mais visitada do Brasil por estrangeiros, tem a maior comunidade árabe-libanesa do sul do Brasil, templo budista de quatro andares, mesquita que parece ter sido transportada do Oriente Médio, e uma gastronomia que junta o churrasco gaúcho, a culinária árabe, o temaki de Japão e o assado argentino no mesmo quarteirão.
 
-## 📜 Resumo histórico
+## Resumo histórico
 
 A região foi habitada pelos guaranis por milênios antes da chegada dos europeus — e os próprios guaranis eram os herdeiros de ocupações humanas que remontam a pelo menos 8.000 a.C., confirmadas por pesquisas arqueológicas feitas antes da formação do Lago de Itaipu. O nome "Iguaçu" vem do tupi-guarani: *y* (água) + *guasu* (grande) — "água grande", descrição que subestima o que de fato existe ali.
 
@@ -27,12 +27,12 @@ Em 1542, o conquistador espanhol Álvar Núñez Cabeza de Vaca chegou às Catara
 
 → [Leia a história completa](./history.md)
 
-## 📍 O que não perder
+## O que não perder
 
-- [Imperdíveis](./must-to-see.md) — 🌊 As Cataratas (Brasil e Argentina), Itaipu e Marco das Três Fronteiras.
-- [Vale a Visita](./nice-to-see.md) — 🐦 Parque das Aves, Templo Budista e compras no Paraguai.
+- [Imperdíveis](./must-to-see.md) — As Cataratas (Brasil e Argentina), Itaipu e Marco das Três Fronteiras.
+- [Vale a Visita](./nice-to-see.md) — Parque das Aves, Templo Budista e compras no Paraguai.
 
-## 🎬 Para entrar no clima
+## Para entrar no clima
 
 **Filmes:** *The Mission* (1986, Roland Joffé) — rodado parcialmente nas Cataratas do Iguaçu e ambientado exatamente nessa região no século XVIII, nas missões jesuítas entre os guaranis; *Indiana Jones e o Reino da Caveira de Cristal* (2008) — usou as Cataratas como cenário numa cena de perseguição; *Mr. Magoo* (1997) — também filmou nas Cataratas, se isso conta como recomendação
 

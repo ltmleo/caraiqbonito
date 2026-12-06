@@ -1,9 +1,9 @@
 ---
 title: Torre de Gálata (*Galata Kulesi*) e Bairro de Karaköy
-sidebar_label: 🗼 Torre de Gálata
+sidebar_label: Torre de Gálata
 ---
 
-# 🗼 Torre de Gálata (*Galata Kulesi*) e Bairro de Karaköy
+# Torre de Gálata (*Galata Kulesi*) e Bairro de Karaköy
 
 A Torre de Gálata foi construída pelos genoveses em 1348 como o ponto mais alto da colônia de Gálata — que ficava fora dos muros de Constantinopla e era administrada de forma autônoma, como uma cidade-estado dentro da cidade imperial. Com seus 67 metros de altura, a torre servia de farol, prisão e posto de observação, e hoje oferece a vista panorâmica de 360 graus mais acessível de Istambul: o Corno de Ouro, o Bósforo, a Península Histórica com suas mesquitas e o lado asiático da cidade ao mesmo tempo. Os ingressos esgotam cedo na alta temporada — reserve online.
 
@@ -11,7 +11,7 @@ Ao redor da Torre fica o bairro de Gálata, com suas ladeiras íngremes cobertas
 
 ![Torre de Gálata](https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&q=80&w=1000)
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Torre+Galata+Istambul+Galata+Kulesi)
+[Fotos no Google Maps](https://www.google.com/maps/search/Torre+Galata+Istambul+Galata+Kulesi)
 
 ---
 

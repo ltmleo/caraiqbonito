@@ -1,10 +1,10 @@
 ---
 title: Guia Comparativo
-sidebar_label: 📊 Guia Comparativo
+sidebar_label: Guia Comparativo
 sidebar_position: 2
 ---
 
-# 📊 Guia Comparativo de Atrações
+# Guia Comparativo de Atrações
 
 Compare as principais atrações de Istambul, Berlim, Praga, Bratislava, Viena e Budapeste em uma única tabela interativa. Escolha a cidade abaixo para visualizar os detalhes:
 

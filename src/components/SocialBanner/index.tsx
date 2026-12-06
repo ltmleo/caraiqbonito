@@ -37,10 +37,9 @@ export default function SocialBanner() {
   return (
     <section className={styles.banner}>
       <div className={`container ${styles.inner}`}>
-        <div className={styles.text}>
-          <p className={styles.kicker}>A viagem continua por lá</p>
-          <h2 className={styles.title}>Fotos, vídeos e os bastidores de cada destino</h2>
-        </div>
+        <p className={styles.text}>
+          Fotos e vídeos das viagens saem primeiro no Instagram e no TikTok.
+        </p>
         <ul className={styles.links}>
           {channels.map((c) => (
             <li key={c.name}>

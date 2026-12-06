@@ -1,9 +1,9 @@
 ---
 title: Grande Bazar (*Kapalıçarşı*)
-sidebar_label: 🛍️ Grande Bazar
+sidebar_label: Grande Bazar
 ---
 
-# 🛍️ Grande Bazar (*Kapalıçarşı*)
+# Grande Bazar (*Kapalıçarşı*)
 
 O Grande Bazar é o mercado coberto mais antigo do mundo ainda em funcionamento e, com as suas mais de 4.000 lojas distribuídas por 61 ruas cobertas, possivelmente o maior. Fundado pelo sultão Maomé II em 1461 — logo após a conquista de Constantinopla, como fonte de renda para custear a manutenção de Santa Sofia —, o bazar nunca fechou: sobreviveu a terremotos, incêndios, ocupações e impérios.
 
@@ -13,7 +13,7 @@ Entrar no Grande Bazar é entrar num estado alterado de percepção. A luz vem d
 
 Dica prática: a barganha é culturalmente aceita, mas tem seus limites — negociações muito abaixo do preço pedido são mal vistas. Um desconto de 15%–25% sobre o primeiro preço é razoável. Recusar um chá oferecido pelo vendedor antes de negociar é considerado grosseria — aceite, beba, e então decida se compra. Vá sem pressa; o bazar fecha às 19h, com pausas nos horários de oração. Aos domingos, está fechado.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Grande+Bazar+Istambul+Kapalicarsi)
+[Fotos no Google Maps](https://www.google.com/maps/search/Grande+Bazar+Istambul+Kapalicarsi)
 
 ---
 

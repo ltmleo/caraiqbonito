@@ -1,9 +1,9 @@
 ---
 title: Hammam — o banho turco
-sidebar_label: 🧖‍♂️ Hammam — o banho turco
+sidebar_label: Hammam — o banho turco
 ---
 
-# 🧖‍♂️ Hammam — o banho turco
+# Hammam — o banho turco
 
 O *hammam* é um dos legados mais duradouros da civilização otomana, e fazer um em Istambul não é turismo — é participar de uma tradição de higiene, socialização e ritual que remonta ao século XVI. No auge do Império Otomano, a cidade tinha mais de 150 banhos públicos; hoje restam dezenas, dos quais vários funcionam em edifícios históricos de mármore projetados pelo arquiteto imperial Sinan.
 
@@ -19,7 +19,7 @@ Hammams recomendados para visitantes:
 
 Dica: banhos separados para homens e mulheres na maioria dos hammams históricos. Roupa de baixo pode ser mantida. Gorjeta ao *tellak* (atendente) é esperada — cerca de 15%–20% do valor.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Cemberlitas+Hamami+Istambul)
+[Fotos no Google Maps](https://www.google.com/maps/search/Cemberlitas+Hamami+Istambul)
 
 ---
 

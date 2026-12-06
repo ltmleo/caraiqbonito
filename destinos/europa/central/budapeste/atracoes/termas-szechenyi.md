@@ -1,9 +1,9 @@
 ---
 title: Termas Széchenyi (*Széchenyi Gyógyfürdő*)
-sidebar_label: ♨️ Termas Széchenyi
+sidebar_label: Termas Széchenyi
 ---
 
-# ♨️ Termas Széchenyi (*Széchenyi Gyógyfürdő*)
+# Termas Széchenyi (*Széchenyi Gyógyfürdő*)
 
 Budapeste está construída sobre uma das maiores reservas de água termal do mundo: mais de 100 fontes naturais brotam sob a cidade, a temperaturas entre 21°C e 76°C. Romanos usavam essas águas em Aquincum. Os otomanos construíram seus *hammams* sobre elas. Os Habsburgos ergueram palácios sobre as fontes. Visitar uma terma em Budapeste não é turismo — é participar de uma tradição de dois mil anos.
 
@@ -13,7 +13,7 @@ As **Termas Széchenyi** são as maiores e mais famosas: construídas entre 1909
 
 Leve toalha, chinelo e roupa de banho. Locker e toalha podem ser alugados no local. Chegue cedo nos fins de semana — a fila pode ser longa. No verão, as noites de sábado têm o famoso "Sparty" — festa noturna nas piscinas com DJs, muito procurada por jovens viajantes.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Termas+Szechenyi+Budapeste)
+[Fotos no Google Maps](https://www.google.com/maps/search/Termas+Szechenyi+Budapeste)
 
 ---
 

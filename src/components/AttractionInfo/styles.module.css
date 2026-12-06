@@ -1,87 +1,43 @@
+/* Linha de serviço da atração: "Pago · Ingresso: €15 · Reservar antes · Tempo: 2h" */
 .wrap {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
-  margin: 0.5rem 0 1rem;
+  margin: 0.25rem 0 1.25rem;
+  padding: 0.6rem 0;
+  border-top: 1px solid var(--cqb-rule);
+  border-bottom: 1px solid var(--cqb-rule);
+  font-size: 0.92rem;
+  color: var(--cqb-muted);
 }
 
 .badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.3rem;
-  padding: 0.3rem 0.75rem;
-  border-radius: 99px;
-  font-size: 0.78rem;
-  font-family: 'IBM Plex Mono', monospace;
-  font-weight: 500;
   max-width: 100%;
-  border: 1px solid transparent;
-  line-height: 1.4;
 }
 
-/* Pago */
-.paid {
-  background: rgba(220, 38, 38, 0.08);
-  color: #b91c1c;
-  border-color: rgba(220, 38, 38, 0.2);
+.badge + .badge::before {
+  content: "·";
+  margin: 0 0.55rem;
+  color: var(--cqb-rule);
+  font-weight: 700;
 }
 
-[data-theme='dark'] .paid {
-  background: rgba(248, 113, 113, 0.12);
-  color: #fca5a5;
-  border-color: rgba(248, 113, 113, 0.2);
-}
-
-/* Gratuito */
+.paid,
 .free {
-  background: rgba(22, 163, 74, 0.08);
-  color: #15803d;
-  border-color: rgba(22, 163, 74, 0.2);
+  color: var(--cqb-ink);
+  font-weight: 600;
 }
 
-[data-theme='dark'] .free {
-  background: rgba(74, 222, 128, 0.1);
-  color: #4ade80;
-  border-color: rgba(74, 222, 128, 0.2);
-}
-
-/* Reserva obrigatória */
 .warn {
-  background: rgba(202, 138, 4, 0.08);
-  color: #a16207;
-  border-color: rgba(202, 138, 4, 0.2);
+  color: var(--cqb-accent);
+  font-weight: 600;
 }
 
-[data-theme='dark'] .warn {
-  background: rgba(250, 204, 21, 0.1);
-  color: #fcd34d;
-  border-color: rgba(250, 204, 21, 0.2);
+.neutral {
+  color: var(--cqb-muted);
 }
 
-/* Link dentro do badge de reserva */
 .link {
   color: inherit;
   text-decoration: underline;
   text-underline-offset: 2px;
-  text-decoration-style: dotted;
-  opacity: 0.9;
-  transition: opacity 0.2s;
-}
-
-.link:hover {
-  opacity: 1;
-  text-decoration-style: solid;
-}
-
-/* Neutro (duração, nota…) */
-.neutral {
-  background: rgba(0, 0, 0, 0.04);
-  color: #444;
-  border-color: rgba(0, 0, 0, 0.07);
-}
-
-[data-theme='dark'] .neutral {
-  background: rgba(255, 255, 255, 0.07);
-  color: rgba(255, 255, 255, 0.75);
-  border-color: rgba(255, 255, 255, 0.1);
 }

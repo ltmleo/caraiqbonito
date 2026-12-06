@@ -2,7 +2,7 @@
 sidebar_position: 1
 ---
 
-# 🇦🇷 El Calafate
+# El Calafate
 
 import CityCard from '@site/src/components/DestinyCard';
 import elCalafate from './el-calafate.json';
@@ -19,7 +19,7 @@ Os arredores completam o quadro: a 80 km, o Perito Moreno avança 2 metros por d
 
 O nome da cidade vem de um arbusto nativo de frutinhas roxas chamado *calafate* (*Berberis buxifolia*), cujas flores amarelas pontilham a estepe na primavera. Segundo a lenda tehuelche, quem come o calafate inevitavelmente retorna à Patagônia. Se for verdade, a confitura de calafate servida nos cafés da cidade é uma armadilha deliciosa.
 
-## 🏰 Resumo histórico
+## Resumo histórico
 
 Antes dos brancos, esta região era território dos Tehuelches (Aónikenk) — povo nômade que caçava guanacos e deixou pinturas rupestres nas grutas da Punta Walichu, a apenas 9 km do centro da cidade atual, com 3 a 4 mil anos de idade. O primeiro contato documentado da região com exploradores europeus data de 1867, quando uma expedição comandada por Guillermo Gardiner navegou o Rio Santa Cruz em direção às nascentes dos Andes.
 
@@ -27,20 +27,20 @@ A história moderna começa no início do século XX, quando fazendeiros inglese
 
 → [Leia a história completa](./history.md)
 
-## 👀 O que não perder
+## O que não perder
 
-- ⭐ [Imperdíveis](./must-to-see.md) — Perito Moreno, navegação pelos glaciares, Fitz Roy
-- 🗺️ [Vale a Visita](./nice-to-see.md) — Laguna Nimez, Glaciarium, Punta Walichu, estâncias
+- [Imperdíveis](./must-to-see.md) — Perito Moreno, navegação pelos glaciares, Fitz Roy
+- [Vale a Visita](./nice-to-see.md) — Laguna Nimez, Glaciarium, Punta Walichu, estâncias
 
-## 🎭 Para entrar no clima
+## Para entrar no clima
 
-🎬 **Filmes:** *Into the Wild* (espírito patagônico), *The Revenant* (sobrevivência na paisagem gelada), *Touching the Void* (alpinismo extremo nos Andes)
+**Filmes:** *Into the Wild* (espírito patagônico), *The Revenant* (sobrevivência na paisagem gelada), *Touching the Void* (alpinismo extremo nos Andes)
 
-📺 **Séries:** *Patagonia Raw* (BBC, fauna e paisagens), episódio especial da *Top Gear* filmado na Patagônia (Road trip Bariloche–Ushuaia passando pela região)
+**Séries:** *Patagonia Raw* (BBC, fauna e paisagens), episódio especial da *Top Gear* filmado na Patagônia (Road trip Bariloche–Ushuaia passando pela região)
 
-📚 **Livros:** *In Patagonia* de Bruce Chatwin (o clássico absoluto, que moldou o imaginário do viajante moderno sobre a região), *The Old Patagonian Express* de Paul Theroux, *Patagonia* de Francisco Coloane
+**Livros:** *In Patagonia* de Bruce Chatwin (o clássico absoluto, que moldou o imaginário do viajante moderno sobre a região), *The Old Patagonian Express* de Paul Theroux, *Patagonia* de Francisco Coloane
 
-🎵 **Músicas:** Mercedes Sosa e Atahualpa Yupanqui para o espírito argentino profundo; Los Chalchaleros para o folclore que embala as estâncias; qualquer álbum de Gustavo Cerati para a viagem de carro pela estepe
+**Músicas:** Mercedes Sosa e Atahualpa Yupanqui para o espírito argentino profundo; Los Chalchaleros para o folclore que embala as estâncias; qualquer álbum de Gustavo Cerati para a viagem de carro pela estepe
 
 ---
 

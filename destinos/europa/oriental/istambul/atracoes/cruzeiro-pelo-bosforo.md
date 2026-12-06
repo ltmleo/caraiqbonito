@@ -1,9 +1,9 @@
 ---
 title: Cruzeiro pelo Bósforo
-sidebar_label: ⛴️ Cruzeiro pelo Bósforo
+sidebar_label: Cruzeiro pelo Bósforo
 ---
 
-# ⛴️ Cruzeiro pelo Bósforo
+# Cruzeiro pelo Bósforo
 
 O Bósforo tem 31 quilômetros de comprimento e entre 700 metros e 3 km de largura — e fazer a travessia entre Europa e Ásia, com os palácios otomanos, fortalezas medievais e yalis (casas de veraneio de madeira do século XVIII) desfilando nas margens, é uma das experiências mais memoráveis que Istambul oferece.
 
@@ -13,7 +13,7 @@ Para quem quer o roteiro completo, os cruzeiros turísticos que partem do Cais d
 
 ![Cruzeiro pelo Bósforo](https://images.unsplash.com/photo-1527838832700-5059252407fa?auto=format&fit=crop&q=80&w=1000)
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Bósforo+Eminönü+ferry+Istambul)
+[Fotos no Google Maps](https://www.google.com/maps/search/Bósforo+Eminönü+ferry+Istambul)
 
 ---
 

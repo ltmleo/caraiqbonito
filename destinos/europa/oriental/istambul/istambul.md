@@ -2,14 +2,14 @@
 sidebar_position: 1
 ---
 
-# 🇹🇷 Istambul
+# Istambul
 
 import CityCard from '@site/src/components/DestinyCard';
 import istambul from './istambul.json';
 
 <CityCard city={istambul} />
 
-> **Em poucas palavras:** 🕌 Istambul é a única cidade do mundo construída sobre dois continentes. Foi capital de três grandes impérios: Romano, Bizantino e Otomano. É um lugar onde nenhum horizonte concentra mais camadas de história humana. 🌍🕌⛴️✨
+> **Em poucas palavras:** Istambul é a única cidade do mundo construída sobre dois continentes. Foi capital de três grandes impérios: Romano, Bizantino e Otomano. É um lugar onde nenhum horizonte concentra mais camadas de história humana.
 
 Chegar a Istambul de avião e olhar pela janela enquanto o avião desce já é uma experiência: de um lado o Mar de Mármara, do outro o Corno de Ouro, e no meio uma cidade de 15 milhões de pessoas espalhada por colinas e peninsulas, com minaretes subindo acima dos telhados como uma floresta de pedra apontando para o mesmo céu. A cidade que os gregos chamavam de Bizâncio, os romanos de Constantinopla, os eslavos de Tsargrad e os vikings de Miklagård — "a Grande Cidade" — ainda é, dois milênios depois de sua fundação, exatamente isso: grande, incomparável, inexplicável.
 
@@ -17,7 +17,7 @@ Istambul não se visita, se vive — e mesmo assim não se entende de primeira. 
 
 E depois há o Bósforo. O estreito de 31 quilômetros que separa a Europa da Ásia e faz de Istambul a única metrópole verdadeiramente intercontinental do mundo. Fazer a travessia de ferry — 15 minutos, preço irrisório, vista de partir o coração — é cruzar entre dois continentes como quem pega um ônibus. É uma das experiências mais fáceis e mais extraordinárias que o mundo tem a oferecer.
 
-## 📜 Resumo histórico
+## Resumo histórico
 
 Bizâncio foi fundada por colonos gregos de Mégara por volta de 667 a.C. ao longo de um golfo protegido chamado Corno de Ouro. Em 330 d.C., o imperador romano Constantino reconheceu o valor estratégico incomparável do local — no ponto exato onde a Europa encontra a Ásia, controlando o Mediterrâneo e o Mar Negro — e transferiu a capital do Império Romano para cá, batizando a cidade de Constantinopla. Por mais de mil anos foi a maior e mais rica cidade da Europa, capital do Império Bizantino e bastião da cristandade oriental.
 
@@ -25,12 +25,12 @@ Em 29 de maio de 1453, o sultão Maomé II, com 21 anos, conquistou a cidade ap�
 
 → [Leia a história completa](./history.md)
 
-## 📍 O que não perder
+## O que não perder
 
-- [Imperdíveis](./must-to-see.md) — 🏛️ Santa Sofia, Mesquita Azul, Palácio Topkapi, Cisterna da Basílica e o Bósforo
-- [Vale a Visita](./nice-to-see.md) — 🛍️ O Grande Bazar, Galata e os bairros vibrantes.
+- [Imperdíveis](./must-to-see.md) — Santa Sofia, Mesquita Azul, Palácio Topkapi, Cisterna da Basílica e o Bósforo
+- [Vale a Visita](./nice-to-see.md) — O Grande Bazar, Galata e os bairros vibrantes.
 
-## 🎬 Para entrar no clima
+## Para entrar no clima
 
 **Filmes:** *Inferno* (2016, Ron Howard) — parte do enredo se passa em Istambul e usa a Cisterna da Basílica de forma memorável; *From Russia with Love* (1963) — o filme da série James Bond ambientado em Istambul, que captura a cidade na era de Ouro do turismo europeu; *Yol* (1982, Yılmaz Güney) — Palma de Ouro em Cannes, retrato cru da Turquia moderna
 

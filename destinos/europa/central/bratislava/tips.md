@@ -1,8 +1,8 @@
-# 💡 Dicas
+# Dicas
 
-> **Resumo:** 💶 Bratislava é a capital europeia mais acessível que você vai visitar numa viagem pela Europa Central — cerveja por €1,50, almoço completo por €7, táxi do aeroporto por €10 —, compacta o suficiente para fazer tudo a pé e perfeita para um bate-e-volta. 🚆💰🇸🇰
+> **Resumo:** Bratislava é a capital europeia mais acessível que você vai visitar numa viagem pela Europa Central — cerveja por €1,50, almoço completo por €7, táxi do aeroporto por €10 —, compacta o suficiente para fazer tudo a pé e perfeita para um bate-e-volta.
 
-## 🚆 Chegando e se locomovendo
+## Chegando e se locomovendo
 
 O **Aeroporto de Bratislava M.R. Štefánik** fica a apenas 10 km do centro histórico — um dos mais próximos da Europa. As opções de chegada:
 
@@ -15,7 +15,7 @@ O **Aeroporto de Bratislava M.R. Štefánik** fica a apenas 10 km do centro hist
 
 Dentro da cidade, **o centro histórico é 100% caminhável** — todas as atrações principais ficam num raio de 1,5 km entre si. Para o Castelo de Devín ou o aeroporto, use o transporte público (bondes, ônibus e trólebus da empresa DPB). Bilhetes custam ~€1,10 (60 min) ou €3,50 (dia inteiro), comprados em máquinas nas paradas ou no app **IDS BK**. Valide sempre ao embarcar — fiscais circulam regularmente.
 
-## 📅 Melhor época para visitar
+## Melhor época para visitar
 
 **Primavera (abril–junho):** Ótima escolha. Temperaturas de 14°C a 22°C, flores nos parques, dia longo. Menor pressão turística que no verão.
 
@@ -25,11 +25,11 @@ Dentro da cidade, **o centro histórico é 100% caminhável** — todas as atra�
 
 **Inverno (novembro–março):** Frio (-2°C a 5°C), dias curtos. Os mercados de Natal da Praça Principal são aconchegantes e muito menos saturados de turistas que os de Viena ou Praga. Bratislava no frio tem um charme melancólico que combina com sua história.
 
-## 💶 Dinheiro e pagamentos
+## Dinheiro e pagamentos
 
 A Eslováquia **usa o euro (€)** desde 2009 — sem complicações de câmbio.
 
-### 💳 Cartões e Câmbio (Wise e Nomad)
+### Cartões e Câmbio (Wise e Nomad)
 *   **Melhores opções:** Wise e Nomad são perfeitos aqui. A aceitação de cartões é alta no centro e em shoppings.
 *   **Dinheiro vivo:** Bratislava é mais barata que suas vizinhas, mas alguns pubs "raiz" ou bancas de mercado ainda preferem dinheiro. Tenha sempre uns €20 em notas pequenas.
 *   **ATMs:** Use caixas de bancos oficiais (como VÚB, Tatra banka ou Slovenská sporiteľna) para evitar taxas extras de saque.
@@ -41,7 +41,7 @@ A Eslováquia **usa o euro (€)** desde 2009 — sem complicações de câmbio.
 - Torre UFO: ~€12
 - Trem Bratislava–Viena: ~€10–15
 
-## 🗣️ Idioma
+## Idioma
 
 O idioma oficial é o **eslovaco** — língua eslava próxima do tcheco (falantes de tcheco entendem bem o eslovaco e vice-versa, com algum esforço). O inglês funciona razoavelmente bem no centro histórico, hotéis e restaurantes turísticos. Fora do centro e com a geração mais velha, pode ser necessário paciência e gestos.
 
@@ -49,13 +49,13 @@ Húngaro é falado por cerca de 10% da população eslovaca, especialmente no su
 
 Palavras úteis em eslovaco: *dobrý deň* (bom dia), *ďakujem* (obrigado/a), *prosím* (por favor / de nada), *koľko stojí?* (quanto custa?), *kde je...?* (onde fica...?), *Na zdravie!* (saúde!). A pronúncia é fonética uma vez que você aprende os diacríticos — o "č" é "tch", o "š" é "sh" e o "ž" é o "j" de "jour" em francês.
 
-## 🛡️ Segurança
+## Segurança
 
 Bratislava é uma cidade muito segura — os eslovacos a descrevem como tranquila até o ponto de ser às vezes entediante. Furtos em bolsas e bolsos são raros mas existem nas áreas mais turísticas. O transporte público noturno funciona e as ruas do centro são seguras até tarde.
 
 Um alerta específico: **beber álcool na rua pública é proibido** em Bratislava e pode resultar em multa. O consumo é liberado apenas em espaços licenciados (bares, restaurantes, esplanadas, eventos) — diferente de muitas outras cidades da Europa do Leste.
 
-## 📶 Conectividade
+## Conectividade
 
 eSIMs europeus funcionam normalmente na Eslováquia. Wi-Fi está disponível em hotéis, cafés e restaurantes sem exceção. A cobertura 4G/5G no centro é boa.
 
@@ -64,7 +64,7 @@ eSIMs europeus funcionam normalmente na Eslováquia. Wi-Fi está disponível em 
 - *Bolt* — mais popular que Uber em Bratislava para transporte por app
 - *Google Maps* — funciona bem offline
 
-## 🎭 Cultura e etiqueta
+## Cultura e etiqueta
 
 Os eslovacos são mais reservados com desconhecidos do que os brasileiros, mas calorosos com quem demonstra interesse genuíno no país. A piada que os próprios eslovacos contam sobre si mesmos é que são o povo mais subvalorizado da Europa — e que isso os agrada, porque significa que as coisas boas do país continuam para eles.
 

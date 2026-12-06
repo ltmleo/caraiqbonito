@@ -1,9 +1,9 @@
 ---
 title: Szentendre — a cidade colorida às margens do Danúbio
-sidebar_label: 🎨 Szentendre — a cidade colorida às margens do Danúbio
+sidebar_label: Szentendre — a cidade colorida às margens do Danúbio
 ---
 
-# 🎨 Szentendre — a cidade colorida às margens do Danúbio
+# Szentendre — a cidade colorida às margens do Danúbio
 
 A 40 minutos de trem suburban (*HÉV*) da Estação Batthyány tér, Szentendre é uma das escapadas favoritas dos budapestinos no fim de semana — e um dos lugares mais fotografados da Hungria. Fundada por sérvios ortodoxos que fugiram dos otomanos no final do século XVII, a cidade tem um centro histórico de casinhas barrocas coloridas em tons de laranja, rosa e ocre, igrejas ortodoxas, ruas de paralelepípedo e o Danúbio visível nas beiradas.
 
@@ -13,7 +13,7 @@ A 40 minutos de trem suburban (*HÉV*) da Estação Batthyány tér, Szentendre 
 
 Para uma tarde de verão, combine o trem de ida com o barco de volta — a companhia Mahart opera o serviço fluvial de maio a setembro, e a descida pelo Danúbio ao entardecer com Budapeste aparecendo no horizonte é difícil de superar.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Szentendre+Hungria)
+[Fotos no Google Maps](https://www.google.com/maps/search/Szentendre+Hungria)
 
 ---
 

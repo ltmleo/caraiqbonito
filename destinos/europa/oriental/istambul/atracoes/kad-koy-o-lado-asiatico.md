@@ -1,9 +1,9 @@
 ---
 title: Kadıköy — o lado asiático
-sidebar_label: 🌍 Kadıköy — o lado asiático
+sidebar_label: Kadıköy — o lado asiático
 ---
 
-# 🌍 Kadıköy — o lado asiático
+# Kadıköy — o lado asiático
 
 Do Cais de Eminönü, um ferry de 20 minutos atravessa o Bósforo e desembarca numa Istambul completamente diferente: Kadıköy, o principal bairro do lado asiático, é mais local, mais barato, mais tranquilo e, para muitos visitantes, mais agradável do que o centro histórico superlotado. Não tem grandes monumentos — tem mercados de comida esplêndidos, cafés independentes, bares de vinil, livrarias, restaurantes de peixe, o mercado de rua de Moda e o Parque Moda com vista para o estreito.
 
@@ -13,7 +13,7 @@ O mercado coberto de Kadıköy (*Tarihi Kadıköy Çarşısı*) é o melhor luga
 
 Fazer a travessia no ferry ao entardecer, com o sol laranja sobre as mesquitas da Península Histórica, é uma das experiências mais baratas e mais bonitas que Istambul oferece.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Kadiköy+Istambul+lado+asiático)
+[Fotos no Google Maps](https://www.google.com/maps/search/Kadiköy+Istambul+lado+asiático)
 
 ---
 

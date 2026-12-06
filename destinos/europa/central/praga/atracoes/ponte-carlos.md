@@ -1,9 +1,9 @@
 ---
 title: Ponte Carlos (*Karlův Most*)
-sidebar_label: 🌉 Ponte Carlos
+sidebar_label: Ponte Carlos
 ---
 
-# 🌉 Ponte Carlos (*Karlův Most*)
+# Ponte Carlos (*Karlův Most*)
 
 A Ponte Carlos é provavelmente a ponte mais bonita da Europa, e esse não é um elogio exagerado. Construída a partir de 1357 por ordem de Carlos IV — com a primeira pedra colocada às 5h31 do dia 9 de julho, conforme o cálculo astrológico que formava a sequência 1-3-5-7-9-7-5-3-1 —, a ponte de pedra de 500 metros de comprimento cruzou seis séculos praticamente intacta.
 
@@ -13,7 +13,7 @@ De dia, a ponte ferve de músicos, pintores, vendedores de artesanato e turistas
 
 ![Ponte Carlos](https://www.civitatis.com/f/republica-checa/praga/guia/puente-carlos.jpg)
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Ponte+Carlos+Praga)
+[Fotos no Google Maps](https://www.google.com/maps/search/Ponte+Carlos+Praga)
 
 ---
 

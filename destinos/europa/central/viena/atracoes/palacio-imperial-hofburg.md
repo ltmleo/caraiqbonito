@@ -1,9 +1,9 @@
 ---
 title: Palácio Imperial Hofburg
-sidebar_label: 🏰 Palácio Imperial Hofburg
+sidebar_label: Palácio Imperial Hofburg
 ---
 
-# 🏰 Palácio Imperial Hofburg
+# Palácio Imperial Hofburg
 
 O Hofburg não é um palácio — é uma cidade dentro da cidade. Construído no século XIII como fortaleza medieval, foi ampliado por todos os imperadores habsburgos ao longo de seiscentos anos até ocupar um quarteirão inteiro no centro de Viena. O resultado é um complexo de 18 alas, 19 pátios e mais de 2.600 cômodos onde viveu a família mais poderosa da Europa por mais de seis séculos.
 
@@ -13,7 +13,7 @@ Hoje o Hofburg é sede da presidência da República Austríaca e, ao mesmo temp
 
 Um dia inteiro não é suficiente para ver tudo. Priorize os Aposentos Imperiais e o Museu Sisi — a combinação é emocionalmente impactante e historicamente densa de um jeito que poucas exposições conseguem ser.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Palacio+Imperial+Hofburg+Viena)
+[Fotos no Google Maps](https://www.google.com/maps/search/Palacio+Imperial+Hofburg+Viena)
 
 ---
 

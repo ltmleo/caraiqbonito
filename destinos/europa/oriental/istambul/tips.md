@@ -1,8 +1,8 @@
-# 💡 Dicas
+# Dicas
 
-> **Resumo:** 💶 Istambul usa a lira turca — e essa é a informação mais importante. A cidade é extraordinariamente acessível, mas exige atenção ao câmbio e segurança. Com as dicas certas, sua experiência na "Grande Cidade" será inesquecível. 🚆💰🇹🇷✨
+> **Resumo:** Istambul usa a lira turca — e essa é a informação mais importante. A cidade é extraordinariamente acessível, mas exige atenção ao câmbio e segurança. Com as dicas certas, sua experiência na "Grande Cidade" será inesquecível.
 
-## 🚆 Chegando ao aeroporto e se locomovendo
+## Chegando ao aeroporto e se locomovendo
 
 O **Aeroporto Internacional de Istambul** (*Istanbul Havalimanı*, código IST) é um dos maiores do mundo, inaugurado em 2018 na parte europeia da cidade, a cerca de 40 km do centro. É o hub da Turkish Airlines — que opera voos diretos de São Paulo (Guarulhos) para Istambul, com duração de aproximadamente 12 horas.
 
@@ -19,15 +19,15 @@ Dentro da cidade, o transporte público de Istambul cobre praticamente tudo com 
 
 **Istanbulkart:** o cartão de transporte integrado de Istambul. Funciona em metrô, bonde, ferry e ônibus. Compre nas máquinas ou guichês do aeroporto ou das estações — o depósito inicial custa alguns liras e depois você recarrega conforme necessário. Usar o Istanbulkart é sempre mais barato do que pagar individualmente em cada viagem.
 
-## 💶 Dinheiro — a informação mais importante
+## Dinheiro — a informação mais importante
 
 A moeda da Turquia é a **Lira Turca (TRY ou ₺)**. Devido à inflação volátil, os preços podem mudar rápido.
 
-### 💳 Cartões e Câmbio (Wise e Nomad)
+### Cartões e Câmbio (Wise e Nomad)
 *   **Wise e Nomad:** Funcionam bem em lojas, shoppings e restaurantes maiores. É a forma mais segura e barata de pagar.
 *   **Dica:** Praticamente nenhuma casa de câmbio em Istambul aceita Real (BRL). Se precisar de espécie, leve **Euros ou Dólares** e troque lá, ou saque Liras diretamente do ATM com o Wise.
 
-### 💵 Onde o dinheiro é essencial
+### Onde o dinheiro é essencial
 *   **Cash is King:** Mercados (Bazar das Especiarias, Grande Bazar), pequenas lojas, comidas de rua e táxis preferem (ou só aceitam) dinheiro vivo. Tenha sempre liras na carteira.
 *   **ATMs:** Procure bancos como **Halkbank**, **Ziraat Bankasi** ou **Türkiye İş Bankası**.
 
@@ -39,7 +39,7 @@ A moeda da Turquia é a **Lira Turca (TRY ou ₺)**. Devido à inflação volát
 - Hammam básico: a partir de 600–800 TRY; hammams históricos de €50–110
 - Ferry público pelo Bósforo: ~50–100 TRY por trecho
 
-## 📅 Melhor época para visitar
+## Melhor época para visitar
 
 **Primavera (abril–maio):** A melhor época. Temperaturas de 15°C a 22°C, o Festival das Tulipas em abril enche os parques de cor, menos turistas do que no verão, dias longos. Ideal para caminhar pela cidade sem medo do calor.
 
@@ -49,7 +49,7 @@ A moeda da Turquia é a **Lira Turca (TRY ou ₺)**. Devido à inflação volát
 
 **Inverno (novembro–março):** Frio (pode nevar), menos turistas, preços menores. Istambul com neve sobre as cúpulas das mesquitas é uma visão extraordinária. Muitos sites de museus têm horários reduzidos.
 
-## 🗣️ Idioma
+## Idioma
 
 O idioma oficial é o **turco** (*Türkçe*) — língua altaica, sem parentesco com árabe, persa ou qualquer língua europeia, embora use o alfabeto latino desde a reforma de Atatürk em 1928.
 
@@ -57,7 +57,7 @@ O **inglês funciona bem** nas áreas turísticas de Sultanahmet, Beyoğlu, hot�
 
 Palavras básicas em turco: *Merhaba* (olá), *Teşekkür ederim* (obrigado/a), *Lütfen* (por favor), *Evet / Hayır* (sim / não), *Ne kadar?* (quanto custa?), *Nerede?* (onde?), *Şerefe!* (saúde! — ao brindar). Qualquer tentativa de falar turco é recebida com desproporcionalmente boa vontade.
 
-## 🕌 Vestimenta e etiqueta em mesquitas
+## Vestimenta e etiqueta em mesquitas
 
 Istambul é uma cidade laica mas com maioria muçulmana praticante. Na rua, não há código de vestimenta — shorts e tops são totalmente comuns na temporada de calor. O código só se aplica ao entrar em mesquitas:
 
@@ -69,7 +69,7 @@ Istambul é uma cidade laica mas com maioria muçulmana praticante. Na rua, não
 
 Os horários de oração variam conforme a estação — vale verificar antes de sair. Há apps de horário de oração disponíveis gratuitamente.
 
-## 🛡️ Segurança
+## Segurança
 
 Istambul é geralmente segura para turistas nas áreas frequentadas, mas há golpes recorrentes que merecem atenção específica:
 
@@ -83,7 +83,7 @@ Istambul é geralmente segura para turistas nas áreas frequentadas, mas há gol
 
 Esses alertas são para prevenção, não para alarme — a grande maioria dos turistas passa pela cidade sem nenhum problema.
 
-## 📶 Conectividade
+## Conectividade
 
 eSIMs internacionais (Airalo, Holafly) funcionam bem na Turquia. Cobertura 4G boa no centro e razoável nos bairros periféricos. Wi-Fi disponível em hotéis, cafés e restaurantes sem exceção.
 

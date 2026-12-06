@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 import Link from '@docusaurus/Link';
 import styles from './styles.module.css';
 
@@ -14,11 +14,18 @@ export type CardDestination = {
 };
 
 export default function DestinationCard({ dest }: { dest: CardDestination }) {
+  const imgRef = useRef<HTMLImageElement>(null);
+  // The image may fail before React hydrates, so onError never fires.
+  useEffect(() => {
+    const img = imgRef.current;
+    if (img && img.complete && img.naturalWidth === 0) img.style.visibility = 'hidden';
+  }, []);
   return (
     <Link to={dest.link} className={styles.card}>
       <div className={styles.media}>
         {dest.image && (
           <img
+            ref={imgRef}
             src={dest.image}
             alt=""
             loading="lazy"
@@ -29,7 +36,6 @@ export default function DestinationCard({ dest }: { dest: CardDestination }) {
         {dest.status === 'em-breve' && <span className={styles.soon}>Em breve</span>}
       </div>
       <span className={styles.meta}>
-        {dest.flag && <span aria-hidden>{dest.flag} </span>}
         {dest.country}
         {dest.stayDays && <> · {dest.stayDays} dias</>}
       </span>

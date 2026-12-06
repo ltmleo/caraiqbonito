@@ -1,9 +1,9 @@
 ---
 title: Palácio Topkapi (*Topkapı Sarayı*)
-sidebar_label: 🏰 Palácio Topkapi
+sidebar_label: Palácio Topkapi
 ---
 
-# 🏰 Palácio Topkapi (*Topkapı Sarayı*)
+# Palácio Topkapi (*Topkapı Sarayı*)
 
 O Topkapi foi o centro do Império Otomano por mais de 400 anos — não apenas residência dos sultões, mas a sede de governo, o tesouro imperial, a escola de formação de burocratas e militares, e o Harém, onde viviam as mulheres da corte com sua própria hierarquia, educação e intrigas políticas. Construído pelo sultão Maomé II a partir de 1459 no ponto mais alto da Península Histórica, o complexo ocupa 700 mil metros quadrados e é formado por quatro pátios que se revelam progressivamente — cada portal marca o acesso a um nível mais restrito de poder.
 
@@ -15,7 +15,7 @@ Os destaques: a **Sala do Tesouro** — onde estão o punhal de esmeraldas (troi
 
 Reserve pelo menos meio dia. Compre o ingresso online com antecedência para evitar filas que podem chegar a horas na alta temporada.
 
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/Palacio+Topkapi+Istambul+Topkapi+Sarayi)
+[Fotos no Google Maps](https://www.google.com/maps/search/Palacio+Topkapi+Istambul+Topkapi+Sarayi)
 
 ---
 
