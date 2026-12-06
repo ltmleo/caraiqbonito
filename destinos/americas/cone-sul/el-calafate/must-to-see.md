@@ -1,3 +1,7 @@
+---
+sidebar_position: 3
+---
+
 # Imperdíveis
 
 > **Resumo:** Dois fenômenos da natureza que não têm igual no planeta — o Glaciar Perito Moreno, que avança, troveja e desaba ao vivo, e o Fitz Roy em El Chaltén, cujos picos de granito cortam o céu com uma violência geométrica que deixa qualquer fotógrafo sem palavras.

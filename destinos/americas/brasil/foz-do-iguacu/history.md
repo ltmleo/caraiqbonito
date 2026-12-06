@@ -1,3 +1,7 @@
+---
+sidebar_position: 2
+---
+
 # História
 
 > **Resumo:** Foz do Iguaçu é uma cidade jovem sobre terras milenares. De reduto de guaranis a colônia militar, de propriedade privada salva por Santos Dumont à explosão épica de Itaipu. Uma história de fronteiras que se tornaram encontros.

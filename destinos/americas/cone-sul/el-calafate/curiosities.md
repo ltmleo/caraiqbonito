@@ -1,3 +1,7 @@
+---
+sidebar_position: 7
+---
+
 # Curiosidades
 
 > **Resumo:** Uma cidade que leva o nome de uma frutinha de lenda, um glaciar que é uma das poucas geleiras do mundo que *cresce*, e uma montanha que só foi escalada pela primeira vez em 1952 — El Calafate e seus arredores são cheios de detalhes que nenhum roteiro padrão vai te contar.

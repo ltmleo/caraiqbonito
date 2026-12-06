@@ -1,3 +1,8 @@
+---
+sidebar_position: 8
+pagination_label: Dicas de Istambul
+---
+
 # Dicas
 
 > **Resumo:** Istambul usa a lira turca — e essa é a informação mais importante. A cidade é extraordinariamente acessível, mas exige atenção ao câmbio e segurança. Com as dicas certas, sua experiência na "Grande Cidade" será inesquecível.

@@ -1,3 +1,7 @@
+---
+sidebar_position: 7
+---
+
 # Curiosidades
 
 > **Resumo:** Bratislava é a única capital europeia que faz fronteira com dois países diferentes, que teve pelo menos quatro nomes distintos ao longo da história e cuja principal estátua turística foi colocada numa esquina para que os trabalhadores pudessem olhar as pernas das mulheres que passavam. Isso já diz muito sobre o espírito da cidade.

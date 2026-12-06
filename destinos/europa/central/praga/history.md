@@ -1,3 +1,7 @@
+---
+sidebar_position: 2
+---
+
 # História
 
 > **Resumo:** Praga tem mais de mil anos de história documentada, mas sua alma foi forjada em três momentos decisivos: a grandiosidade imperial do século XIV sob Carlos IV, o trauma e a resistência do século XX entre nazistas e soviéticos, e a redenção pacífica da Revolução de Veludo em 1989. O que sobrou dessas camadas é uma cidade que carrega a história na pedra das ruas — literalmente.

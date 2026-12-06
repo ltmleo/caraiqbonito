@@ -1,3 +1,8 @@
+---
+sidebar_position: 8
+pagination_label: Dicas de Foz do Iguaçu
+---
+
 # Dicas
 
 > **Resumo:** Planeje seu tempo em Foz: documentação para cruzar fronteiras, transporte entre parques e o melhor momento para ver as águas em fúria. Com organização, você aproveita o melhor dos três países.

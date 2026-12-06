@@ -1,3 +1,7 @@
+---
+sidebar_position: 2
+---
+
 # História
 
 > **Resumo:** Berlim é uma cidade que testemunhou os extremos da experiência humana no século XX. De capital de um império em ascensão a epicentro do nazismo, de cidade dividida por um muro a capital de uma Alemanha reunificada, sua história é um relato de destruição e renascimento.

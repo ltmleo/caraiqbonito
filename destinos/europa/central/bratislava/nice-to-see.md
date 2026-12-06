@@ -1,3 +1,7 @@
+---
+sidebar_position: 4
+---
+
 # Vale a Visita
 
 > **Resumo:** Quem fica mais de um dia em Bratislava descobre que a cidade guarda suas melhores surpresas um pouco fora do óbvio: uma igrejinha toda azul que parece ter saído de um conto de fadas, ruínas medievais num penhasco sobre dois rios, um memorial soviético com vista panorâmica, e uma capital de vinho que poucos turistas conhecem logo fora da cidade.

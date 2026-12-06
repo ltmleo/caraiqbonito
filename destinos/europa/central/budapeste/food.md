@@ -1,3 +1,7 @@
+---
+sidebar_position: 6
+---
+
 # Comida
 
 > **Resumo:** A gastronomia húngara é famosa pelo uso generoso de páprica e sabores intensos. Em Budapeste, a comida é uma celebração de tradições rurais misturadas com a sofisticação dos cafés históricos da era Austro-Húngara.

@@ -1,3 +1,8 @@
+---
+sidebar_position: 8
+pagination_label: Dicas de Bratislava
+---
+
 # Dicas
 
 > **Resumo:** Bratislava é a capital europeia mais acessível que você vai visitar numa viagem pela Europa Central — cerveja por €1,50, almoço completo por €7, táxi do aeroporto por €10 —, compacta o suficiente para fazer tudo a pé e perfeita para um bate-e-volta.

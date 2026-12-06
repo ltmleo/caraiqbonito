@@ -1,3 +1,7 @@
+---
+sidebar_position: 3
+---
+
 # Imperdíveis
 
 > **Resumo:** Bratislava não tem a quantidade de grandes atrações de Viena ou Praga — e essa é precisamente sua graça. O que tem é concentrado, caminhável e denso em história: um castelo que domina o Danúbio, a catedral onde reis húngaros foram coroados por quase três séculos, uma Cidade Velha que cabe numa tarde e te surpreende a cada esquina, e uma ponte comunista futurista que se tornou o símbolo mais improvável da cidade.

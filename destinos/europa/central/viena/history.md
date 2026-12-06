@@ -1,3 +1,7 @@
+---
+sidebar_position: 2
+---
+
 # História
 
 > **Resumo:** Viena tem três mil anos de ocupação humana, mas sua personalidade foi forjada em seis séculos de domínio habsburgo (1440–1918), que a transformaram de fortaleza romana em capital de um império continental — e no traumático século XX, que a encolheu, humilhou e fez renascer como a cidade serena e culta que existe hoje.

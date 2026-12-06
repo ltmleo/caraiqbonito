@@ -1,3 +1,7 @@
+---
+sidebar_position: 4
+---
+
 # Vale a Visita
 
 > **Resumo:** Foz vai muito além das águas: o Parque das Aves é um santuário de cores, o Templo Budista e a Mesquita revelam uma fé diversa, e Ciudad del Este no Paraguai oferece um caos vibrante para compras. Uma cidade plural que surpreende a cada bairro.

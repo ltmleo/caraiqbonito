@@ -1,3 +1,7 @@
+---
+sidebar_position: 2
+---
+
 # História
 
 > **Resumo:** Budapeste tem três mil anos de ocupação documentada, mas sua identidade foi forjada em dois momentos extremos: o apogeu imperial do final do século XIX e o catastrófico século XX. Transformou cada camada de trauma em caráter, tornando-se uma das cidades mais dramáticas e belas do mundo.

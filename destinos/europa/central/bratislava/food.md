@@ -1,3 +1,7 @@
+---
+sidebar_position: 6
+---
+
 # Comida
 
 > **Resumo:** A culinária eslovaca é rústica, honesta e profundamente ligada às tradições rurais e montanhosas. Em Bratislava, você encontrará pratos que utilizam ingredientes simples como batata, queijo de ovelha e repolho para criar sabores únicos e reconfortantes.

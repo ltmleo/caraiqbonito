@@ -1,3 +1,7 @@
+---
+sidebar_position: 4
+---
+
 # Vale a Visita
 
 > **Resumo:** Para além dos monumentos obrigatórios, Budapeste revela sua personalidade mais autêntica nos ruin bars do Distrito Judaico, no mercado mais exuberante da Europa Central, no museu que confronta a história com brutalidade honesta, e na cidade ribeirinha a 40 minutos de metrô que parece um quadro húngaro ganhando vida.

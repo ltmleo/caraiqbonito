@@ -1,3 +1,7 @@
+---
+sidebar_position: 6
+---
+
 # Comida
 
 > **Resumo:** A gastronomia em Foz do Iguaçu é uma deliciosa mistura de influências brasileiras, paraguaias e argentinas, refletindo sua posição na Tríplice Fronteira. De peixes típicos do Rio Paraná a carnes nobres e pratos árabes, a cidade é um verdadeiro polo gastronômico.

@@ -1,3 +1,8 @@
+---
+sidebar_position: 8
+pagination_label: Dicas de Praga
+---
+
 # Dicas
 
 > **Resumo:** Praga é uma das capitais europeias mais acessíveis em custo, mais compactas em distância e mais ricas em conteúdo — mas tem algumas especificidades que valem saber antes de chegar, especialmente em relação à moeda (coroas!), ao transporte e às estações do ano.

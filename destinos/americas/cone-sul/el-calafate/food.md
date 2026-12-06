@@ -1,3 +1,7 @@
+---
+sidebar_position: 6
+---
+
 # Comida
 
 > **Resumo:** A gastronomia da Patagônia argentina é famosa por seus sabores rústicos e ingredientes únicos. Em El Calafate, a estrela indiscutível é o cordeiro patagônico, mas as sobremesas com o fruto que dá nome à cidade também são imperdíveis.

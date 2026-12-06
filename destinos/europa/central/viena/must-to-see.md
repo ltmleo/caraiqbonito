@@ -1,3 +1,7 @@
+---
+sidebar_position: 3
+---
+
 # Imperdíveis
 
 > **Resumo:** Viena é uma cidade de palácios — não metaforicamente, mas literalmente: há mais palácios imperiais visitáveis aqui do que em qualquer outra cidade europeia. A seleção abaixo não é uma lista de "melhores atrações" mas um mapa das camadas que formam a identidade de Viena: a grandiosidade imperial, a devoção religiosa medieval, a obsessão musical e a virada artística que reinventou o Ocidente no início do século XX.

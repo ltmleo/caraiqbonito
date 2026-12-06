@@ -1,3 +1,7 @@
+---
+sidebar_position: 3
+---
+
 # Imperdíveis
 
 > **Resumo:** Foz do Iguaçu tem dois gigantes mundiais: as Cataratas e a Itaipu Binacional. Complementar isso com o lado argentino e o Marco das Três Fronteiras é garantir uma jornada inesquecível pela força da natureza e do homem.

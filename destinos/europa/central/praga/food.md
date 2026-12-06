@@ -1,3 +1,7 @@
+---
+sidebar_position: 6
+---
+
 # Comida
 
 > **Resumo:** A culinária tcheca é conhecida por ser substancial, rica em carnes, molhos densos e massas conhecidas como *kneidlíky*. Em Praga, você encontrará pratos que aquecem a alma, acompanhados daquela que é considerada por muitos a melhor cerveja do mundo.

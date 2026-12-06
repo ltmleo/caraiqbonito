@@ -1,3 +1,7 @@
+---
+sidebar_position: 3
+---
+
 # Imperdíveis
 
 > **Resumo:** Berlim tem o raro privilégio de concentrar marcos que definem o curso do século XX. São lugares que carregam o peso da história imperial, os traumas do nazismo e da Guerra Fria, e a superação que transformou a cidade na metrópole vibrante que ela é hoje.

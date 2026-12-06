@@ -1,3 +1,7 @@
+---
+sidebar_position: 3
+---
+
 # Imperdíveis
 
 > **Resumo:** Praga tem o raro privilégio de concentrar suas grandes atrações num raio caminhável — o Castelo no alto da colina, a Ponte Carlos cruzando o rio, o Relógio Astronômico na Praça da Cidade Velha e o Bairro Judaico logo ao lado. São quatro mundos distintos, e cada um deles é extraordinário por razões completamente diferentes.

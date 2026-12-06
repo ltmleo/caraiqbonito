@@ -1,3 +1,7 @@
+---
+sidebar_position: 4
+---
+
 # Vale a Visita
 
 > **Resumo:** Se você já fez o circuito obrigatório e ainda tem tempo, Praga recompensa quem se aventura além das rotas marcadas — com um muro grafitado que virou símbolo de liberdade, uma casa que dança à beira do rio e uma colina verde no coração da cidade com a réplica de uma torre francesa.

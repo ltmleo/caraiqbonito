@@ -1,3 +1,7 @@
+---
+sidebar_position: 6
+---
+
 # Comida
 
 > **Resumo:** A culinária de Berlim é um reflexo de sua história e diversidade. Da clássica salsicha com curry à influência marcante da imigração turca, a cidade oferece sabores reconfortantes e pratos que são verdadeiras instituições culturais.

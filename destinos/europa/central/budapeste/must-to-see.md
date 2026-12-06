@@ -1,3 +1,7 @@
+---
+sidebar_position: 3
+---
+
 # Imperdíveis
 
 > **Resumo:** Budapeste tem um punhado de atrações que nenhum roteiro honesto pode ignorar — não porque sejam simplesmente bonitas, mas porque cada uma delas é uma porta de entrada para uma camada diferente da cidade: o Parlamento para a grandiosidade imperial, o Castelo para a história medieval, as Termas para o legado romano-otomano, o Bastião para o sonho neogótico e os Sapatos no Danúbio para o trauma incontornável.

@@ -1,3 +1,7 @@
+---
+sidebar_position: 7
+---
+
 # Curiosidades
 
 > **Resumo:** Berlim é uma cidade que adora contradições e fatos inusitados. Entre coelhos que viveram na "faixa da morte" e um sistema de canais que supera o de Veneza, a capital alemã reserva surpresas em cada esquina.

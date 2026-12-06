@@ -1,3 +1,8 @@
+---
+sidebar_position: 8
+pagination_label: Dicas de Berlim
+---
+
 # Dicas
 
 > **Resumo:** Berlim é uma cidade fácil de navegar, mas com regras próprias. Do sistema de transporte sem catracas à preferência alemã por dinheiro em espécie, algumas dicas práticas podem evitar multas e facilitar sua integração com a vida local.

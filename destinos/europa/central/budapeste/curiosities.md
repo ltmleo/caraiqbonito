@@ -1,3 +1,7 @@
+---
+sidebar_position: 7
+---
+
 # Curiosidades
 
 > **Resumo:** Budapeste guarda curiosidades que oscilam entre o sublime e o absurdo: uma ponte construída por amor filial, um café cuja chave foi jogada ao fundo do Danúbio para que nunca fechasse, e um arquiteto que ficou cego antes de ver sua obra concluída.

@@ -1,3 +1,8 @@
+---
+sidebar_position: 8
+pagination_label: Dicas de Budapeste
+---
+
 # Dicas
 
 > **Resumo:** Budapeste usa o florim húngaro — não o euro —, e essa é a dica mais importante: quem não troca para a moeda local paga mais caro. Com o câmbio certo, a cidade é surpreendentemente acessível.

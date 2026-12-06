@@ -1,3 +1,7 @@
+---
+sidebar_position: 6
+---
+
 # Comida
 
 > **Resumo:** A culinária de Viena é famosa por sua elegância e pela icônica cultura dos cafés. Dos imponentes schnitzels às sobremesas imperiais, comer em Viena é uma experiência que mistura tradição aristocrática com sabores reconfortantes.

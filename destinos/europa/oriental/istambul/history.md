@@ -1,3 +1,7 @@
+---
+sidebar_position: 2
+---
+
 # História
 
 > **Resumo:** Istambul é a única cidade que foi capital de três impérios radicalmente distintos: Romano, Bizantino e Otomano. Mais de 2.600 anos de história contínua fazem dela o palimpsesto urbano mais extraordinário da humanidade.

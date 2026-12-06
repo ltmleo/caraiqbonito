@@ -1,3 +1,7 @@
+---
+sidebar_position: 2
+---
+
 # História
 
 > **Resumo:** Bratislava passou por tantas mãos ao longo de sua história que só ganhou um nome definitivamente eslovaco em 1919, depois de séculos como fortaleza romana, capital húngara, cidade dos Habsburgos e laboratório do comunismo soviético. Entender esse acúmulo é entender por que a cidade parece ao mesmo tempo familiar e estranha — como alguém que cresceu em muitas casas e carrega os sotaques de todas elas.

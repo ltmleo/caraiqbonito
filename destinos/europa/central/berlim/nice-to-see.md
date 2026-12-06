@@ -1,3 +1,7 @@
+---
+sidebar_position: 4
+---
+
 # Vale a Visita
 
 > **Resumo:** Berlim é uma cidade de camadas. Além dos marcos imperdíveis, existem lugares que revelam a sofisticação prussiana, o cotidiano da Guerra Fria e a beleza dos seus vastos espaços verdes. Estes são os destinos que recompensam quem decide ficar um dia a mais.

@@ -1,3 +1,8 @@
+---
+sidebar_position: 8
+pagination_label: Dicas de El Calafate
+---
+
 # Dicas
 
 > **Resumo:** Não há voo direto do Brasil, o câmbio argentino exige atenção redobrada, e o vento patagônico ríspido é tão real quanto o gelo — mas quem chega preparado tem uma das viagens mais impactantes da América do Sul pela frente.

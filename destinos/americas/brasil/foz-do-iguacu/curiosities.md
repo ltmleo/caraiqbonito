@@ -1,3 +1,7 @@
+---
+sidebar_position: 7
+---
+
 # Curiosidades
 
 > **Resumo:** Foz do Iguaçu guarda curiosidades que desafiam a imaginação: as Cataratas que impressionaram Eleanor Roosevelt, o papel de Santos Dumont como herói da fronteira, a lenda trágica de Naipi e Tarobá, e os recordes mundiais da Itaipu.

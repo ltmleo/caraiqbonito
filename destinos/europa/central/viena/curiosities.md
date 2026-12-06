@@ -1,3 +1,7 @@
+---
+sidebar_position: 7
+---
+
 # Curiosidades
 
 > **Resumo:** Viena é uma cidade de paradoxos magníficos: o berço da psicanálise e da música clássica foi também o lugar onde Hitler foi rejeitado duas vezes como artista; a cidade que inventou os cafés como espaço de liberdade intelectual foi também a capital de um dos impérios mais autoritários da história. Cada pedra do centro histórico tem pelo menos dois lados.

@@ -1,3 +1,7 @@
+---
+sidebar_position: 2
+---
+
 # História
 
 > **Resumo:** Território milenar dos Tehuelches, depois colonizado por estancieiros europeus e explorado por geógrafos argentinos, El Calafate só ganhou forma de cidade no século XX — impulsionada, acima de tudo, pela criação do Parque Nacional Los Glaciares e pela descoberta internacional de seus glaciares.

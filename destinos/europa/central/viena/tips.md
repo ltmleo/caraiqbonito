@@ -1,3 +1,8 @@
+---
+sidebar_position: 8
+pagination_label: Dicas de Viena
+---
+
 # Dicas
 
 > **Resumo:** Viena é cara para os padrões brasileiros mas razoável para os europeus — e com planejamento simples (ingresso de pé na ópera, jardins gratuitos, museus com dia livre) dá para ter uma experiência de primeira classe sem primeiro preço. O transporte público é tão bom que táxi é desperdício.

@@ -1,3 +1,7 @@
+---
+sidebar_position: 7
+---
+
 # Curiosidades
 
 > **Resumo:** Istambul guarda curiosidades que desafiam o tempo: uma cidade com dois continentes, cabeças de Medusa invertidas em cisternas, gatos que são cidadãos e tulipas que conquistaram a Europa. Cada fato revela uma camada de mistério dessa metrópole milenar.

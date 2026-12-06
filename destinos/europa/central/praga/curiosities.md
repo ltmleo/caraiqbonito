@@ -1,3 +1,7 @@
+---
+sidebar_position: 7
+---
+
 # Curiosidades
 
 > **Resumo:** Praga acumula mil anos de história, lendas, alquimistas, reis supersticiosos e escritores geniais — e o resultado é uma coleção de curiosidades que vai da matemática medieval ao absurdo kafkiano, passando por cerveja mais barata que água e um museu que Hitler construiu sem querer.

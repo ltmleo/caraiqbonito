@@ -1,3 +1,7 @@
+---
+sidebar_position: 4
+---
+
 # Vale a Visita
 
 > **Resumo:** Para quem tem tempo além do Perito Moreno — uma reserva de flamingos a 1 km do centro, pinturas rupestres de 4 mil anos, um museu inteiramente dedicado ao gelo e mirantes de 4x4 com vistas que deixam qualquer Instagram com inveja.

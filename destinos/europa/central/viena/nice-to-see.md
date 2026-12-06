@@ -1,3 +1,7 @@
+---
+sidebar_position: 4
+---
+
 # Vale a Visita
 
 > **Resumo:** Viena recompensa quem abandona o roteiro dos grandes palácios e se perde nos mercados, cafés históricos, bairros excêntricos e cemitérios onde a maior concentração de gênios musicais por metro quadrado do mundo dorme seu sono definitivo.

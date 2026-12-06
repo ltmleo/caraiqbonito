@@ -1,3 +1,7 @@
+---
+sidebar_position: 6
+---
+
 # Comida
 
 > **Resumo:** Istambul é uma das capitais gastronômicas do mundo, onde os sabores do Oriente e do Ocidente se encontram. A culinária turca vai muito além do kebab, oferecendo uma explosão de especiarias, pães frescos, pratos vegetarianos ricos e doces que são verdadeiras obras de arte.
