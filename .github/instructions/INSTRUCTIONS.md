@@ -1,409 +1,390 @@
 ---
 name: carai-q-bonito
 description: >
-  Gera o conjunto completo de arquivos Markdown para um novo destino no site de viagens
-  "Carai Q Bonito!" (projeto Docusaurus). Use esta skill sempre que o usuário pedir para
-  adicionar um destino, cidade, país ou local turístico ao site — mesmo que ele não mencione
-  "skill" ou "Docusaurus" explicitamente. Triggers típicos: "adiciona Berlim", "cria os
-  arquivos para Tokyo", "quero colocar Lisboa no site", "gera o conteúdo para Paris",
-  "novo destino: Roma". A skill gera todos os 7 arquivos obrigatórios de uma vez (ou
-  individualmente se solicitado), com conteúdo denso, embasado e agradável de ler —
-  sempre com um breve resumo no início de cada seção. Inclui geração do destiny.json e
-  importação do CityCard na página principal.
+  Gera o conjunto completo de arquivos de um novo destino no site de viagens
+  "Carai Que Bonito!" (projeto Docusaurus). Use esta skill sempre que o usuário pedir para
+  adicionar um destino, cidade, país ou local turístico ao site, mesmo que ele não mencione
+  "skill" ou "Docusaurus" explicitamente. Triggers típicos: "adiciona Lisboa", "cria os
+  arquivos para Tokyo", "quero colocar Roma no site", "gera o conteúdo para Paris",
+  "novo destino: Porto". A skill gera a ficha da cidade ([cidade].json), as 7 páginas do guia
+  e uma página por atração em atracoes/, com conteúdo denso, embasado em fontes e sem emojis.
 ---
 
-# ✈️ Carai Q Bonito! — Gerador de Destinos
+# Carai Que Bonito! — Gerador de destinos
 
-## 📦 O que esta skill faz
+Este guia descreve a estrutura e o estilo atuais do site. Em caso de dúvida, siga um guia já publicado. As referências são `destinos/europa/central/berlim/` (com `AttractionInfo`) e `destinos/europa/central/praga/`.
 
-Gera o conjunto completo de arquivos para um destino no site **Carai Q Bonito!**, seguindo rigorosamente a estrutura de pastas e os padrões de conteúdo do projeto.
+## Estilo: regra geral
 
-Cada destino exige **7 arquivos obrigatórios** (incluindo `destiny.json`) + estrutura de pastas correta.
+O visual do site é editorial e sóbrio. Vale para todos os arquivos:
 
----
+- **Sem emojis** em títulos, listas, links, menus ou `_category_.yaml`. A exceção são os campos `flag` e `icon` do JSON: `flag` é a bandeira do país, e `icon` é um campo herdado que a ficha não exibe.
+- **Títulos curtos e diretos**, sem negrito (`## Mauerpark`, não `## **Mauerpark**`).
+- **Um único `#` por arquivo**, com o nome da seção.
+- Português do Brasil em tudo. Nomes originais entre parênteses e em itálico: `## Ponte Carlos (*Karlův Most*)`.
 
-## 🔄 Fluxo de Trabalho
+## Fluxo de trabalho
 
-### 🔍 1. Pesquisa antes de escrever
+1. **Pesquisar na web** antes de escrever: história, atrações, preços, horários, transporte, câmbio, visto. Priorize sites oficiais de turismo e das próprias atrações, museus e Wikipedia (PT e EN). Preço, horário e regra de reserva saem do site oficial.
+2. **Definir o caminho** da cidade na hierarquia de pastas.
+3. **Criar os arquivos** na ordem deste guia. Se o pedido for de um arquivo só, gere só aquele.
+4. **Rodar `npm run build`**, que regenera o catálogo e falha se houver link quebrado.
+5. **Conferir a checklist** no fim deste guia.
 
-**SEMPRE** use web search para embasar o conteúdo antes de gerar os arquivos. Pesquise:
-- 📜 História da cidade e do país (datas, personagens, eventos-chave)
-- 🗼 Principais pontos turísticos (com endereços, horários, curiosidades)
-- 🤯 Fatos inusitados e curiosidades verificáveis
-- 🧳 Dicas práticas atualizadas (transporte, moeda, clima, idioma)
-- 🎬 Material cultural complementar (filmes, livros, músicas ambientadas no local)
+## Estrutura de pastas
 
-Use múltiplas buscas. Priorize fontes primárias: sites oficiais de turismo, Wikipedia (PT e EN), museus, guias reconhecidos (Lonely Planet, Atlas Obscura, Time Out).
-
-### 🗂️ 2. Identificar a localização na hierarquia
-
-Determine o caminho correto:
 ```
-destinos/[continente]/[regiao]/[cidade]/
+destinos/
+└── [continente]/
+    ├── _category_.yaml
+    ├── index.md
+    └── [regiao]/
+        ├── _category_.yaml
+        ├── index.md
+        └── [cidade]/
+            ├── [cidade].json      ficha da cidade
+            ├── [cidade].md        visão geral      (sidebar_position: 1)
+            ├── history.md         História         (2)
+            ├── must-to-see.md     Imperdíveis      (3)
+            ├── nice-to-see.md     Vale a Visita    (4)
+            ├── atracoes/          Atrações         (5)
+            │   ├── _category_.yaml
+            │   └── [atracao].md   uma por atração
+            ├── food.md            Comida           (6)
+            ├── curiosities.md     Curiosidades     (7)
+            └── tips.md            Dicas            (8)
 ```
 
-Exemplos:
-- 🇩🇪 Berlim → `destinos/europa/central/berlim/`
-- 🇯🇵 Tokyo → `destinos/asia/leste-asiatico/tokyo/`
-- 🇦🇷 Buenos Aires → `destinos/america-do-sul/cone-sul/buenos-aires/`
+- Slugs em minúsculas, sem acento, com hífen: `foz-do-iguacu`, `el-calafate`.
+- `[cidade].json` e `[cidade].md` têm **exatamente o nome da pasta**. É assim que o catálogo e o menu encontram a cidade.
+- Continentes existentes: `europa` (regiões `central`, `oriental`) e `americas` (regiões `brasil`, `cone-sul`). Reaproveite antes de criar. Exemplo: Buenos Aires fica em `destinos/americas/cone-sul/buenos-aires/`.
 
-### ✍️ 3. Gerar os arquivos
+### Região ou continente novo
 
-Gere **todos os 7 arquivos** de uma vez, na ordem abaixo. Se o usuário pedir apenas um arquivo específico, gere só aquele.
+`_category_.yaml`:
 
+```yaml
+label: '[Nome da região]'
+position: [número]
+```
+
+`index.md`:
+
+```markdown
+---
+title: [Nome da região]
+sidebar_position: 1
 ---
 
-## 📂 Os 7 Arquivos Obrigatórios
+# [Nome da região]
 
-### 📄 Arquivo 0: `destiny.json` — Dados do Destino
+[Uma frase sobre a região.]
 
-Gerado **antes** do `[cidade].md`. Contém todos os dados estruturados do destino para alimentar o componente `CityCard`.
+import DocCardList from '@theme/DocCardList';
+
+<DocCardList />
+```
+
+Continente novo também entra no menu do topo, em `docusaurus.config.ts` (`navbar.items`).
+
+## Arquivos
+
+### 1. `[cidade].json` — ficha da cidade
+
+Alimenta a ficha no topo do guia (`CityCard`), o catálogo e o mapa da home.
 
 ```json
 {
   "name": "[Cidade]",
   "country": "[País]",
-  "flag": "[emoji da bandeira]",
-  "tagline": "[Uma frase de efeito que capture a essência do destino]",
-  "heroImage": "[URL de imagem de alta qualidade do Wikimedia Commons ou similar]",
-  "currency": "[símbolo da moeda, ex: €, $, ¥]",
-  "stayDays": "[X–Y dias recomendados]",
+  "flag": "[bandeira do país]",
+  "isoCode": "[código numérico ISO 3166-1, com 3 dígitos, ex: 276]",
+  "coordinates": { "lat": 52.52, "lng": 13.405 },
+  "tagline": "[Uma frase direta e concreta sobre a cidade]",
+  "heroImage": "[URL da foto principal]",
+  "currency": "[símbolo da moeda, ex: €]",
+  "stayDays": "[intervalo, ex: 3–5]",
   "stats": [
     { "id": "populacao", "label": "População", "value": "[valor]" },
     { "id": "area", "label": "Área", "value": "[X km²]" },
-    { "id": "idioma", "label": "Idioma", "value": "[idioma principal]" },
-    { "id": "moeda", "label": "Moeda", "value": "[nome da moeda (símbolo)]", "sub": "1 [SIGLA] ≈ R$ [valor]" },
-    { "id": "fuso", "label": "Fuso horário", "value": "UTC[±X]", "sub": "[diferença em relação ao BRT]" },
-    { "id": "aeroporto", "label": "Aeroporto", "value": "[código IATA]", "sub": "[Nome do Aeroporto]" }
+    { "id": "idioma", "label": "Idioma", "value": "[idioma]" },
+    { "id": "moeda", "label": "Moeda", "value": "[nome (símbolo)]", "sub": "1 [SIGLA] ≈ R$ [valor]" },
+    { "id": "fuso", "label": "Fuso horário", "value": "UTC[±X]", "sub": "[diferença para Brasília]" },
+    { "id": "aeroporto", "label": "Aeroporto", "value": "[IATA]", "sub": "[nome do aeroporto]" }
   ],
   "weather": {
-    "current": { "season": "[estação atual]", "temp": "[temp média atual] °C" },
+    "current": { "season": "[estação]", "temp": "[X °C]" },
     "seasons": [
-      { "name": "Primavera", "icon": "🌸", "temp": "[X–Y °C]", "desc": "[descrição curta]" },
-      { "name": "Verão", "icon": "☀️", "temp": "[X–Y °C]", "desc": "[descrição curta]" },
-      { "name": "Outono", "icon": "🍂", "temp": "[X–Y °C]", "desc": "[descrição curta]" },
-      { "name": "Inverno", "icon": "❄️", "temp": "[X–Y °C]", "desc": "[descrição curta]" }
+      { "name": "Primavera", "icon": "", "temp": "[X–Y °C]", "desc": "[descrição curta]" },
+      { "name": "Verão", "icon": "", "temp": "[X–Y °C]", "desc": "[descrição curta]" },
+      { "name": "Outono", "icon": "", "temp": "[X–Y °C]", "desc": "[descrição curta]" },
+      { "name": "Inverno", "icon": "", "temp": "[X–Y °C]", "desc": "[descrição curta]" }
     ]
   },
-  "idealMonths": [[números dos meses ideais para visitar, ex: 4, 5, 6]],
+  "idealMonths": [4, 5, 6],
   "costs": {
-    "budget": [valor em moeda local/dia],
-    "mid": [valor],
-    "comfort": [valor],
-    "note": "Valores em [moeda] por pessoa/dia, incluindo hospedagem, alimentação e transporte local."
+    "budget": 80,
+    "mid": 150,
+    "comfort": 300,
+    "note": "Valores em [SIGLA] por pessoa/dia, incluindo hospedagem, alimentação e transporte local."
   },
   "tips": [
-    { "icon": "🎟️", "text": "[dica prática com <strong> para termos-chave]" },
-    { "icon": "🏛️", "text": "[dica sobre atração principal]" },
-    { "icon": "💶", "text": "[dica sobre dinheiro/pagamentos]" },
-    { "icon": "🚲", "text": "[dica de transporte local]" },
-    { "icon": "🌙", "text": "[dica sobre vida noturna ou horários]" }
+    { "icon": "", "text": "[dica prática, com <strong>termo-chave</strong>]" }
   ]
 }
 ```
 
-**💡 Notas sobre o destiny.json:**
-- `heroImage`: busque imagem de alta qualidade no Wikimedia Commons — prefira paisagens urbanas icônicas
-- `stayDays`: indique o intervalo realista (ex: `"3–5"`, `"5–7"`)
-- `tips`: use HTML com `<strong>` para destacar termos-chave dentro do texto
-- `idealMonths`: array com números (1 = janeiro, 12 = dezembro)
+- `isoCode` e `coordinates` são obrigatórios: sem eles a cidade não aparece direito no mapa.
+- `tagline`: um fato, não um slogan. Bom exemplo: "Buda e Peste, uma de cada lado do Danúbio, viraram uma cidade só em 1873."
+- `heroImage`: prefira o Wikimedia Commons. Foto copiada do link de outro site pode sumir.
+- `idealMonths`: 1 é janeiro, 12 é dezembro.
+- `costs`: números puros, na moeda de `currency`.
+- `tips`: 5 dicas. O campo `text` aceita `<strong>`.
 
----
-
-### 📄 Arquivo 1: `[cidade].md` — Página Principal
+### 2. `[cidade].md` — visão geral
 
 ```markdown
 ---
 sidebar_position: 1
-title: [Cidade]
 ---
 
+# [Cidade]
+
 import CityCard from '@site/src/components/DestinyCard';
-import [cidade] from './destiny.json';
+import [cidade] from './[cidade].json';
 
 <CityCard city={[cidade]} />
 
-# 🌍 [Cidade]
+> **Em poucas palavras:** [2–3 frases com a essência do lugar.]
 
-> **Em poucas palavras:** [2-3 frases capturando a essência do lugar — o que o torna único, qual sentimento ele evoca.]
+[Introdução: 3–4 parágrafos com voz autoral. Atmosfera, contradições, por que vale ir.]
 
-[Introdução geral: 3-4 parágrafos envolventes sobre a cidade. Voz autoral, não enciclopédica. Fale sobre atmosfera, contradições, por que vale a pena ir.]
+## Resumo histórico
 
-## 🏰 Resumo histórico
-
-[2-3 parágrafos com os pontos mais marcantes da história. Funciona como teaser para o arquivo history.md.]
+[2–3 parágrafos que levam à página de história.]
 
 → [Leia a história completa](./history.md)
 
-## 👀 O que não perder
+## O que não perder
 
-[Lista rápida com links para must-to-see.md e nice-to-see.md]
+- [Imperdíveis](./must-to-see.md) — [principais atrações]
+- [Vale a Visita](./nice-to-see.md) — [principais atrações]
 
-- ⭐ [Imperdíveis](./must-to-see.md)
-- 🗺️ [Vale a Visita](./nice-to-see.md)
+## Para entrar no clima
 
-## 🎭 Para entrar no clima
+**Filmes:** [filmes ambientados no lugar]
 
-🎬 **Filmes:** [lista de filmes ambientados ou sobre o local]  
-📺 **Séries:** [lista de séries relevantes]  
-📚 **Livros:** [obras literárias ambientadas no local ou sobre sua cultura]  
-🎵 **Músicas:** [artistas ou álbuns que capturam o espírito do lugar]
+**Séries:** [séries]
+
+**Livros:** [livros]
+
+**Músicas:** [artistas ou álbuns]
 
 ---
 
-*Fontes: [lista de fontes usadas neste arquivo]*
+*Fontes: [Nome](https://url); [Nome](https://url)*
 ```
 
----
+- No `import`, o nome da variável não leva hífen: `import elCalafate from './el-calafate.json'`.
+- A primeira imagem do arquivo vira a foto do catálogo. Sem imagem, o catálogo usa `heroImage`. Foto local fica em `static/img/` e entra como `![Praga](/img/prague_hero.png)`.
+- Barra de seções, "Mais na Europa" e anterior/próxima são automáticos. Não escreva esses links à mão.
 
-### 📄 Arquivo 2: `history.md` — História
+### 3. `history.md` — História
 
 ```markdown
-# 🏛️ História
+---
+sidebar_position: 2
+---
 
-> **Resumo:** [2-3 frases com o arco histórico essencial da cidade — origem, momento de maior relevância, situação atual.]
+# História
 
-## ⚔️ [Período ou Era 1, ex: "Origens e Fundação"]
+> **Resumo:** [2–3 frases com o arco histórico.]
 
-[2-3 parágrafos densos. Inclua datas, personagens históricos, contexto político e cultural. Conecte com o que o viajante verá hoje.]
+## [Período ou era]
 
-## 🔥 [Período ou Era 2]
+[2–3 parágrafos com datas, personagens e contexto.]
 
-[Continua o fio narrativo histórico...]
+## O país por trás da cidade
 
-## 🏙️ [Período ou Era 3 — mais recente]
-
-[Como a história moldou a cidade que existe hoje.]
-
-## 🌐 O país por trás da cidade
-
-[1-2 parágrafos sobre o contexto histórico nacional relevante para entender a cidade.]
+[1–2 parágrafos de contexto nacional.]
 
 ---
 
-*Fontes: [lista de fontes — Wikipedia, museus, livros de história, sites oficiais]*
+*Fontes: ...*
 ```
 
-**💡 Dicas de conteúdo para history.md:**
-- 📖 Narre como uma história, não como linha do tempo seca
-- 🔗 Conecte o passado ao presente: "É por isso que hoje você vê..."
-- 👑 Inclua personagens humanos (reis, artistas, revolucionários)
-- 🏛️ Mencione eventos que o viajante pode "visitar" (museus, monumentos)
+Narre como história, não como linha do tempo. Ligue o passado ao que o viajante vê hoje e cite lugares que ele pode visitar.
 
----
+### 4. `must-to-see.md` e `nice-to-see.md` — listas de atrações
 
-### 📄 Arquivo 3: `must-to-see.md` — Imperdíveis
+São **listas de resumos**. O texto completo fica na página de cada atração. São de 4 a 6 atrações por arquivo; cidades grandes podem ter mais.
 
 ```markdown
-# ⭐ Imperdíveis
-
-> **Resumo:** [1-2 frases sobre o que define os pontos imperdíveis desta cidade — o que os torna únicos ou insubstituíveis.]
-
-## 📍 [Nome do Ponto Turístico 1]
-
-[2-3 parágrafos: por que é imperdível, história do local, o que esperar, melhor hora para visitar, dica insider.]
-
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/[nome+do+local])
-
-## 📍 [Nome do Ponto Turístico 2]
-
-[Mesmo formato...]
-
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/[nome+do+local])
-
-[Repita para 4-6 atrações imperdíveis]
-
+---
+sidebar_position: 3
 ---
 
-*Fontes: [sites oficiais dos locais, guias de viagem, Wikipedia]*
+# Imperdíveis
+
+> **Resumo:** [1–3 frases sobre o conjunto.]
+
+## [Atração] (*[Nome original]*)
+
+<AttractionInfo paid={true} price="€15" reservation={true} reservationLink="site.com" reservationUrl="https://site.com" duration="1–2h" note="Fechado às segundas" />
+
+![Nome da atração](https://url-da-imagem)
+
+[Um parágrafo: o que é e por que importa.]
+
+[Ver detalhes, história e informações completas de [Atração]](./atracoes/[atracao].md)
+
+---
 ```
 
-**💡 Dicas de conteúdo para must-to-see.md:**
-- 🎓 Seja generoso com contexto histórico e cultural de cada atração
-- 🕵️ Adicione detalhes que só quem pesquisou sabe (horário de menor movimento, ângulo fotográfico, entrada gratuita em certos dias)
-- ❓ Evite apenas descrever o que é — diga **por que** importa
+Em `nice-to-see.md`, use `sidebar_position: 4` e o título `# Vale a Visita`.
 
----
+`AttractionInfo` não precisa de `import`. Todos os campos são opcionais, então informe só o que foi confirmado no site oficial. Use `paid={false}` para entrada gratuita.
 
-### 📄 Arquivo 4: `nice-to-see.md` — Vale a Visita
+### 5. `atracoes/` — uma página por atração
 
-```markdown
-# 🗺️ Vale a Visita
+Toda atração das duas listas tem a sua página. O nome do arquivo é o slug do nome sem os parênteses: `Ponte Carlos (*Karlův Most*)` vira `ponte-carlos.md`.
 
-> **Resumo:** [1-2 frases sobre o perfil dessas atrações — para quem tem tempo extra ou quer fugir do turismo de massa.]
+`atracoes/_category_.yaml`:
 
-## 📍 [Nome da Atração 1]
-
-[1-2 parágrafos: o que é, por que vale, para quem é ideal.]
-
-📸 [Fotos no Google Maps](https://www.google.com/maps/search/[nome+do+local])
-
-[Repita para 4-6 atrações secundárias]
-
----
-
-*Fontes: [fontes utilizadas]*
-```
-
----
-
-### 📄 Arquivo 5: `curiosities.md` — Curiosidades
-
-```markdown
-# 🤩 Curiosidades
-
-> **Resumo:** [1-2 frases sobre o tipo de surpresas que este destino guarda — históricas, absurdas, deliciosas.]
-
-- 🧩 **[Título da curiosidade]:** [Desenvolvimento em 2-4 frases. Seja específico — números, datas, nomes reais tornam a curiosidade mais impactante.]
-
-- 😲 **[Título da curiosidade]:** [...]
-
-- 🍽️ **[Título da curiosidade]:** [...]
-
-[Mínimo de 10 curiosidades. Mix de: históricas, arquitetônicas, gastronômicas, comportamentais, linguísticas, inusitadas.]
-
----
-
-*Fontes: [fontes para as curiosidades — Atlas Obscura, Wikipedia, livros, reportagens]*
-```
-
-**💡 Dicas de conteúdo para curiosities.md:**
-- ✅ Priorize curiosidades verificáveis (não lendas urbanas sem embasamento)
-- 🦶 Inclua pelo menos 2-3 que o viajante pode "experimentar" no local
-- 🎨 Varie os temas: arquitetura, gastronomia, língua, política, personalidades
-
----
-
-### 📄 Arquivo 6: `food.md` — Comida
-
-```markdown
-# 🍽️ Comida
-
-> **Resumo:** [1-2 frases sobre a identidade gastronômica da cidade — o que define sua culinária e o que o viajante não pode deixar de provar.]
-
-## 🥘 [Prato típico 1]
-
-[2-3 parágrafos: origem do prato, ingredientes principais, onde encontrar a melhor versão, variações regionais.]
-
-📸 ![Nome do prato](https://[link para imagem do prato no Wikimedia Commons ou similar])
-
-## 🍺 [Prato ou bebida típica 2]
-
-[Mesmo formato...]
-
-[Repita para 5-8 itens gastronômicos — inclua pratos, sobremesas e bebidas]
-
-## 🍴 Onde comer
-
-[2-3 parágrafos sobre os tipos de estabelecimentos típicos: mercados, bistrôs, restaurantes tradicionais, street food. Inclua faixa de preço.]
-
----
-
-*Fontes: [sites de gastronomia, guias locais, Wikipedia, blogs culinários]*
-```
-
-**💡 Dicas de conteúdo para food.md:**
-- 🌍 Contextualize a gastronomia dentro da cultura local (influências históricas, imigração, clima)
-- 📸 Inclua imagens reais dos pratos como links diretos (Wikimedia Commons, arquivos de domínio público)
-- 💸 Indique a faixa de preço aproximada em BRL quando possível
-- 🏅 Mencione pratos com reconhecimento internacional (Patrimônio Imaterial da UNESCO, Michelin, etc.)
-
----
-
-### 📄 Arquivo 7: `tips.md` — Dicas
-
-```markdown
-# 💡 Dicas
-
-> **Resumo:** [1-2 frases com o essencial prático — o que faz mais diferença para o viajante que chega pela primeira vez.]
-
-## 🚇 Chegando e se locomovendo
-
-[Transporte do aeroporto, metrô/ônibus/trem, aplicativos úteis, passes de transporte, táxi vs. ride-sharing.]
-
-## ☀️ Melhor época para visitar
-
-[Clima por estação, eventos especiais, temporada alta vs. baixa, dicas de quando ir e quando evitar.]
-
-## 💸 Dinheiro e pagamentos
-
-[Moeda local, taxa de câmbio aproximada em BRL, se cartão é aceito em geral, quanto levar em espécie, gorjeta (costume ou não).]
-
-## 🗣️ Idioma
-
-[Língua oficial, se inglês resolve, expressões básicas úteis em 5-6 palavras, gentilezas culturais relacionadas ao idioma.]
-
-## 🔒 Segurança
-
-[Reputação geral, bairros a evitar, golpes comuns para turistas, dicas de segurança pessoal.]
-
-## 📶 Conectividade
-
-[Chip local vs. roaming, apps essenciais (mapas, tradução, transporte), Wi-Fi público.]
-
-## 🙏 Cultura e etiqueta
-
-[Costumes locais importantes, o que não fazer, vestuário em locais religiosos, horários de funcionamento (ex: siesta), mentalidade local.]
-
----
-
-*Fontes: [sites de turismo oficiais, relatos de viajantes, Lonely Planet, consulados]*
-```
-
----
-
-## ✅ Padrões de Qualidade — Checklist
-
-Antes de entregar os arquivos, verifique:
-
-- [ ] 📄 O `destiny.json` foi gerado com todos os campos obrigatórios preenchidos
-- [ ] 🃏 O `[cidade].md` importa corretamente `CityCard` e `destiny.json`
-- [ ] 📝 Cada arquivo `.md` começa com um **resumo em 1-3 frases** (bloco `> `)
-- [ ] 💎 O conteúdo é **denso mas acessível** — parágrafos ricos, não listas genéricas
-- [ ] 🔗 Todas as informações têm **fontes listadas no final** do arquivo
-- [ ] 📸 Os links de fotos usam o formato Google Maps search (must/nice-to-see) ou links diretos de imagem (food.md)
-- [ ] 🧭 Todos os links internos entre arquivos terminam com `.md` (ex: `[Imperdíveis](./must-to-see.md)`, `[Leia a história completa](./history.md)`)
-- [ ] 📌 O frontmatter `sidebar_position: 1` e `title:` estão presentes **apenas** no arquivo principal `[cidade].md`
-- [ ] 📁 A pasta segue a hierarquia `destinos/[continente]/[regiao]/[cidade]/`
-- [ ] 🇧🇷 O idioma é **Português do Brasil** em todos os arquivos
-- [ ] 🎙️ O tom é **autoral e envolvente** — não um verbete de enciclopédia
-
----
-
-## 🗃️ Estrutura de Pastas Gerada
-
-```
-destinos/
-└── [continente]/
-    └── [regiao]/
-        ├── _category_.yaml        ← criar se não existir
-        └── [cidade]/
-            ├── destiny.json        ← dados estruturados do CityCard
-            ├── [cidade].md         ← sidebar_position: 1 (importa destiny.json + CityCard)
-            ├── history.md
-            ├── must-to-see.md
-            ├── nice-to-see.md
-            ├── curiosities.md
-            ├── food.md
-            └── tips.md
-```
-
-**_category_.yaml** (modelo):
 ```yaml
-label: '[Nome da Região]'
-position: [número]
+label: 'Atrações'
+collapsed: true
+position: 5
+link:
+  type: generated-index
+  slug: /[continente]/[regiao]/[cidade]/atracoes
+  title: 'Atrações de [Cidade]'
+  description: 'Cada atração com o que esperar, quanto custa, se precisa reservar e quanto tempo leva a visita.'
 ```
+
+`atracoes/[atracao].md`:
+
+```markdown
+---
+title: [Atração] (*[Nome original]*)
+sidebar_label: [Atração]
+---
+
+# [Atração] (*[Nome original]*)
+
+<AttractionInfo ... />
+
+[2–4 parágrafos: história, por que importa, o que esperar, melhor horário, detalhe que pouca gente sabe.]
+
+![Nome da atração](https://url-da-imagem)
+
+[Fotos no Google Maps](https://www.google.com/maps/search/Nome+da+Atracao+Cidade)
 
 ---
 
-## 🎤 Tom e Voz
+[← Voltar para Imperdíveis](../must-to-see.md)
+```
 
-O site se chama **"Carai Q Bonito!"** — o nome já diz tudo. A voz deve ser:
+- O link de volta aponta para a lista de origem: `[← Voltar para Vale a Visita](../nice-to-see.md)` quando for o caso.
+- Repita os mesmos dados de `AttractionInfo` na lista e na página.
+- Aviso importante, como reserva obrigatória, vai num bloco `:::tip`.
 
-- 🔥 **Entusiasmada, mas culta** — não um folder turístico, não uma tese acadêmica
-- 🔎 **Específica** — detalhes concretos valem mais que generalidades
-- 🫂 **Humana** — o leitor deve sentir que um amigo viajado está contando
-- 🚀 **Instigante** — após ler, a pessoa deve querer ir *agora*
+**Não rode `scripts/generate-attractions.mjs`.** Ele é da migração antiga e reprocessa todas as cidades: troca o texto completo das páginas de atração pelo resumo das listas e recoloca emojis nos links. Crie as páginas à mão.
 
-❌ Evite: "a cidade é famosa por...", "não deixe de visitar...", "imperdível para os turistas..."  
-✅ Prefira: contexto, história, por que aquilo existe, o que significa para quem vive lá.
+### 6. `food.md` — Comida
+
+```markdown
+---
+sidebar_position: 6
+---
+
+# Comida
+
+> **Resumo:** [1–2 frases sobre a identidade da cozinha local.]
+
+- **[Prato] ([nome original]):** [2–4 frases: o que é, de onde vem, onde ou quando se come.]
+
+---
+
+*Fontes: ...*
+```
+
+De 5 a 8 itens, entre pratos, doces e bebidas.
+
+### 7. `curiosities.md` — Curiosidades
+
+```markdown
+---
+sidebar_position: 7
+---
+
+# Curiosidades
+
+> **Resumo:** [1–2 frases sobre o tipo de surpresa que a cidade guarda.]
+
+- **[Título]:** [2–4 frases com números, datas e nomes reais.]
+
+---
+
+*Fontes: ...*
+```
+
+Cerca de 10 itens verificáveis e de temas variados. Inclua dois ou três que o viajante possa conferir no local. Lenda só entra identificada como lenda.
+
+### 8. `tips.md` — Dicas
+
+```markdown
+---
+sidebar_position: 8
+pagination_label: Dicas de [Cidade]
+---
+
+# Dicas
+
+> **Resumo:** [1–2 frases com o que mais faz diferença para quem chega pela primeira vez.]
+
+## Chegando e se locomovendo
+
+## Melhor época para visitar
+
+## Dinheiro e pagamentos
+
+## Idioma
+
+## Segurança
+
+## Conectividade
+
+## Cultura e etiqueta
+
+---
+
+*Fontes: ...*
+```
+
+Dê valores em moeda local com a referência em reais. Em destino internacional, diga se brasileiro precisa de visto. Acrescente seções próprias do lugar quando fizer sentido, como documentos de fronteira em Foz do Iguaçu.
+
+## Guia comparativo (só Europa)
+
+`destinos/europa/guia-comparativo.md` compara as atrações das cidades europeias. Para incluir uma cidade nova, acrescente os dados em `src/components/CompareTable/data.json`, a cidade na lista `CITIES` de `src/components/CompareTable/index.tsx` e o nome dela no texto da página.
+
+## Tom e voz
+
+- **Entusiasmado, mas culto:** nem folheto turístico, nem tese.
+- **Específico:** um detalhe concreto vale mais que um adjetivo.
+- **Humano:** um amigo viajado contando.
+
+Evite "a cidade é famosa por...", "não deixe de visitar...", "imperdível para os turistas...". Prefira contexto: por que aquilo existe e o que significa para quem vive lá.
+
+## Checklist
+
+- [ ] `[cidade].json` completo, com `isoCode` e `coordinates`, e com o mesmo nome da pasta
+- [ ] As 7 páginas criadas, com o `sidebar_position` certo
+- [ ] Uma página em `atracoes/` para cada atração das duas listas, mais o `_category_.yaml`
+- [ ] `_category_.yaml` e `index.md` na região, se ela for nova
+- [ ] Nenhum emoji em arquivos `.md` ou `.yaml`
+- [ ] Bloco `> **Resumo:**` no topo de cada seção (`> **Em poucas palavras:**` na visão geral)
+- [ ] Fontes com link no fim de `[cidade].md`, `history.md`, `food.md`, `curiosities.md` e `tips.md`
+- [ ] Links internos terminam em `.md`
+- [ ] Preços, horários e reservas conferidos no site oficial
+- [ ] `npm run build` sem erros, com o `src/data/catalogueData.ts` regenerado incluído no commit
